@@ -16,6 +16,8 @@ Milestones:
 - [x] 26/06/2025: `Solved all Range Queries Problems`
 - [x] 30/10/2025: `Solved all Introductory Problems`
 - [x] 07/11/2025: `Solved 300th Problem`
+- [x] 13/11/2026: `Solved all Dynamic Programming Problems`
+
 
 ## Introductory Problems
 
@@ -106,7 +108,7 @@ Milestones:
 | ✔ | Money Sums |  | [Code](Dynamic%20Programming/Money%20Sums.cpp) |
 | ✔ | Removal Game |  | [Code](Dynamic%20Programming/Removal%20Game.cpp) |
 | ✔ | Two Sets II | `Knapsack DP` | [Code](Dynamic%20Programming/Two%20Sets%20II.cpp) |
-|  | Mountain Range |  | [Code](Dynamic%20Programming/Mountain%20Range.cpp) |
+| ✔ | Mountain Range | `Greedy` `DP` | [Code](Dynamic%20Programming/Mountain%20Range.cpp) |
 | ✔ | Increasing Subsequence | `LIS` | [Code](Dynamic%20Programming/Increasing%20Subsequence.cpp) |
 | ✔ | Projects |  | [Code](Dynamic%20Programming/Projects.cpp) |
 | ✔ | Elevator Rides | `Bitmask DP` | [Code](Dynamic%20Programming/Elevator%20Rides.cpp) |
@@ -283,7 +285,7 @@ Milestones:
 | ✔ | Polygon Area |  | [Code](Geometry/Polygon%20Area.cpp) |
 | ✔ | Point in Polygon |  | [Code](Geometry/Point%20in%20Polygon.cpp) |
 | ✔ | Polygon Lattice Points |  | [Code](Geometry/Polygon%20Lattice%20Points.cpp) |
-|  | Minimum Euclidean Distance |  | [Code](Geometry/Minimum%20Euclidean%20Distance.cpp) |
+| ✔ | Minimum Euclidean Distance | `Divide and Conquer` | [Code](Geometry/Minimum%20Euclidean%20Distance.cpp) |
 | ✔ | Convex Hull |  | [Code](Geometry/Convex%20Hull.cpp) |
 | ✔ | Maximum Manhattan Distances | `Chebyshev Transformation` | [Code](Geometry/Maximum%20Manhattan%20Distances.cpp) |
 | ✔ | All Manhattan Distances | `Counting` | [Code](Geometry/All%20Manhattan%20Distances.cpp) |
@@ -388,7 +390,7 @@ Milestones:
 | ✔ | Nearest Shops | `BFS` | [Code](Advanced%20Graph%20Problems/Nearest%20Shops.cpp) |
 | ✔ | Prüfer Code | `Prüfer Code` | [Code](Advanced%20Graph%20Problems/Prüfer%20Code.cpp) |
 | ✔ | Tree Traversals |  | [Code](Advanced%20Graph%20Problems/Tree%20Traversals.cpp) |
-|  | Course Schedule II |  | [Code](Advanced%20Graph%20Problems/Course%20Schedule%20II.cpp) |
+| ✔ | Course Schedule II | `Topological Sort` | [Code](Advanced%20Graph%20Problems/Course%20Schedule%20II.cpp) |
 | ✔ | Acyclic Graph Edges |  | [Code](Advanced%20Graph%20Problems/Acyclic%20Graph%20Edges.cpp) |
 | ✔ | Strongly Connected Edges | `Bridge` | [Code](Advanced%20Graph%20Problems/Strongly%20Connected%20Edges.cpp) |
 |  | Even Outdegree Edges |  | [Code](Advanced%20Graph%20Problems/Even%20Outdegree%20Edges.cpp) |
@@ -476,7 +478,7 @@ Milestones:
 
 | Status | Name | Tags | Link |
 | ---- | ---- | ---- | ---- |
-| ✔ | Bouncing Ball Steps |  | [Code](Additional%20Problems%20II/Bouncing%20Ball%20Steps.cpp) |
+| ✔ | Bouncing Ball Steps | `Math` | [Code](Additional%20Problems%20II/Bouncing%20Ball%20Steps.cpp) |
 |  | Bouncing Ball Cycle |  | [Code](Additional%20Problems%20II/Bouncing%20Ball%20Cycle.cpp) |
 |  | Knight Moves Queries |  | [Code](Additional%20Problems%20II/Knight%20Moves%20Queries.cpp) |
 |  | K Subset Sums I |  | [Code](Additional%20Problems%20II/K%20Subset%20Sums%20I.cpp) |
