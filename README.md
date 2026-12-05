@@ -17,7 +17,7 @@ Milestones:
 - [x] 30/10/2025: `Solved all Introductory Problems`
 - [x] 07/11/2025: `Solved 300th Problem`
 - [x] 13/11/2026: `Solved all Dynamic Programming Problems`
-
+- [x] 05/12/2026: `Solved all Tree Algorithms Problems`
 
 ## Introductory Problems
 
@@ -205,8 +205,8 @@ Milestones:
 | ✔ | Path Queries II | `HLD` | [Code](Tree%20Algorithms/Path%20Queries%20II.cpp) |
 | ✔ | Distinct Colors | `MO on Tree` / `Sack` `Small to Large` | [Code](Tree%20Algorithms/Distinct%20Colors.cpp) |
 | ✔ | Finding a Centroid | `Centroid` | [Code](Tree%20Algorithms/Finding%20a%20Centroid.cpp) |
-| ✔ | Fixed-Length Paths I | `Centroid Decomposition` | [Code](Tree%20Algorithms/Fixed-Length%20Paths%20I.cpp) |
-|  | Fixed-Length Paths II | `Centroid Decomposition` | [Code](Tree%20Algorithms/Fixed-Length%20Paths%20II.cpp) |
+| ✔ | Fixed-Length Paths I | `Centroid Decomposition` / `Small to Large` | [Code](Tree%20Algorithms/Fixed-Length%20Paths%20I.cpp) |
+| ✔ | Fixed-Length Paths II | `Centroid Decomposition` / `Small to Large` | [Code](Tree%20Algorithms/Fixed-Length%20Paths%20II.cpp) |
 
 ## Mathematics
 
