@@ -70,15 +70,18 @@
 
                     <% if (problem.codeLanguages && problem.codeLanguages.length > 0) { %>
                         <div class="language-badges">
-                            <% problem.codeLanguages.forEach(lang => { %>
-                                <span class="language-badge <%= lang.lang %>">
-                                    <% if (lang.lang === 'cpp') { %>
+                            <% const langCounts = {};
+                               problem.codeLanguages.forEach(l => { langCounts[l.lang] = (langCounts[l.lang] || 0) + 1; }); %>
+                            <% Object.entries(langCounts).forEach(([lang, count]) => { %>
+                                <span class="language-badge <%= lang %>"<% if (count > 1) { %> title="<%= count %> solutions"<% } %>>
+                                    <% if (lang === 'cpp') { %>
                                         <i class="fas fa-code"></i> C++
-                                    <% } else if (lang.lang === 'java') { %>
+                                    <% } else if (lang === 'java') { %>
                                         <i class="fab fa-java"></i> Java
-                                    <% } else if (lang.lang === 'python') { %>
+                                    <% } else if (lang === 'python') { %>
                                         <i class="fab fa-python"></i> Python
                                     <% } %>
+                                    <% if (count > 1) { %><span class="language-badge-count"><%= count %></span><% } %>
                                 </span>
                             <% }); %>
                         </div>

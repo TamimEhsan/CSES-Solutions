@@ -61,14 +61,9 @@ class CSESStaticGenerator {
         this.data.topics.forEach(topic => {
             topic.problems.forEach(problem => {
                 const problemPath = path.join(this.topicsPath, topic.id, problem.id);
-                const solutionPath = path.join(topic.name, "");
-                
-                // Check if code files exist
-                const cppPath = path.join(solutionPath, `${problem.name}.cpp`);
-                const javaPath = path.join(solutionPath, `${problem.name}.java`);
-                const pythonPath = path.join(solutionPath, `${problem.name}.py`);
-                
-                problem.solved = fs.existsSync(cppPath) || fs.existsSync(javaPath) || fs.existsSync(pythonPath);
+                // Available code files, e.g. "Missing Number.cpp" and variants like "Missing Number.Sorting.cpp"
+                problem.codeLanguages = this.findCodeFiles(topic.name, problem.name);
+                problem.solved = problem.codeLanguages.length > 0;
                 problem.hasHints = fs.existsSync(path.join(problemPath, 'hints.md'));
                 problem.hasSolution = fs.existsSync(path.join(problemPath, 'solution.md'));
                 problem.hasDescription = fs.existsSync(path.join(problemPath, 'description.md'));
@@ -77,15 +72,50 @@ class CSESStaticGenerator {
                 // console.log(`  - Hints available: ${problem.hasHints}`);
                 // console.log(`  - Solution available: ${problem.hasSolution}`);
                 // console.log(`  - Description available: ${problem.hasDescription}`);
-
-
-                // Available code languages
-                problem.codeLanguages = [];
-                if (fs.existsSync(cppPath)) problem.codeLanguages.push({ name: 'C++', file: `${problem.name}.cpp`, lang: 'cpp' });
-                if (fs.existsSync(javaPath)) problem.codeLanguages.push({ name: 'Java', file: `${problem.name}.java`, lang: 'java' });
-                if (fs.existsSync(pythonPath)) problem.codeLanguages.push({ name: 'Python', file: `${problem.name}.py`, lang: 'python' });
             });
         });
+    }
+
+    /**
+     * Find a problem's solution files in its topic folder.
+     *   "<Problem Name>.<ext>"            main solution, labelled "C++"
+     *   "<Problem Name>.<Variant>.<ext>"  extra solution, labelled "C++ (Variant)"
+     * Ordered by language (C++, Java, Python), main solution first, then variants A-Z.
+     */
+    findCodeFiles(topicDir, problemName) {
+        const languages = [
+            { ext: 'cpp', name: 'C++', lang: 'cpp' },
+            { ext: 'java', name: 'Java', lang: 'java' },
+            { ext: 'py', name: 'Python', lang: 'python' },
+        ];
+        if (!this.dirCache) this.dirCache = new Map();
+        if (!this.dirCache.has(topicDir)) {
+            this.dirCache.set(topicDir, fs.existsSync(topicDir) ? fs.readdirSync(topicDir) : []);
+        }
+
+        const escaped = problemName.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const pattern = new RegExp(`^${escaped}(?:\\.([^.]+))?\\.(cpp|java|py)$`);
+        const slug = s => s.toLowerCase().replace(/\+/g, 'p').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+        const files = [];
+        for (const file of this.dirCache.get(topicDir)) {
+            const m = file.match(pattern);
+            if (!m) continue;
+            const language = languages.find(l => l.ext === m[2]);
+            const variant = m[1] || null;
+            files.push({
+                name: variant ? `${language.name} (${variant})` : language.name,
+                file,
+                lang: language.lang,
+                ext: language.ext,
+                variant,
+                variantSlug: variant ? slug(variant) : null,
+                id: slug(language.name) + (variant ? `-${slug(variant)}` : ''),
+            });
+        }
+        return files.sort((a, b) =>
+            languages.findIndex(l => l.ext === a.ext) - languages.findIndex(l => l.ext === b.ext) ||
+            (a.variant === null ? -1 : b.variant === null ? 1 : a.variant.localeCompare(b.variant)));
     }
 
     loadTemplates() {
@@ -316,7 +346,9 @@ class CSESStaticGenerator {
                     const codeContent = fs.readFileSync(codePath, 'utf8');
                     content.code[lang.name] = {
                         content: this.escapeHtml(codeContent),
-                        language: lang.lang
+                        language: lang.lang,
+                        id: lang.id,
+                        filename: `${problem.id}${lang.variantSlug ? '-' + lang.variantSlug : ''}.${lang.ext}`
                     };
                 } catch (error) {
                     console.warn(`Warning: Could not load ${lang.file} for ${problem.id}`);

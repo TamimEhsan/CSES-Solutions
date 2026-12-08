@@ -146,7 +146,7 @@
                             <% codeEntries.forEach(([lang, data], index) => { %>
                                 <button type="button"
                                         class="lang-btn <%= index === 0 ? 'active' : '' %>"
-                                        onclick="switchLanguage('<%= lang.toLowerCase().replace(/\+/g, 'p').replace(/\s+/g, '-') %>', this)">
+                                        onclick="switchLanguage('<%= data.id %>', this)">
                                     <% if (lang.toLowerCase().includes('c++')) { %>
                                         <i class="fas fa-code me-1"></i>
                                     <% } else if (lang.toLowerCase().includes('java')) { %>
@@ -164,8 +164,8 @@
                         <!-- Language code blocks -->
                         <% codeEntries.forEach(([lang, data], index) => { %>
                             <div class="lang-content <%= index === 0 ? '' : 'd-none' %>"
-                                 id="lang-<%= lang.toLowerCase().replace(/\+/g, 'p').replace(/\s+/g, '-') %>"
-                                 data-filename="<%= problem.id %>.<%= data.language === 'cpp' ? 'cpp' : data.language === 'python' ? 'py' : 'java' %>">
+                                 id="lang-<%= data.id %>"
+                                 data-filename="<%= data.filename %>">
                                 <div class="d-flex justify-content-end gap-2 mb-2">
                                     <button class="btn btn-sm btn-outline-secondary" onclick="downloadCode(this)">
                                         <i class="fas fa-download me-1"></i>Download
@@ -182,7 +182,7 @@
                     <% } else { %>
                         <!-- Single language -->
                         <% codeEntries.forEach(([lang, data]) => { %>
-                            <div class="mb-4" data-filename="<%= problem.id %>.<%= data.language === 'cpp' ? 'cpp' : data.language === 'python' ? 'py' : 'java' %>">
+                            <div class="mb-4" data-filename="<%= data.filename %>">
                                 <div class="d-flex justify-content-between align-items-center mb-2">
                                     <h4 class="text-dark-emphasis"><%= lang %></h4>
                                     <div class="d-flex gap-2">

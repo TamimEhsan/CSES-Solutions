@@ -880,6 +880,25 @@ code[class*="language-"] {
     border-color: rgba(53, 114, 165, 0.2);
 }
 
+.language-badge-count {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.1rem;
+    height: 1.1rem;
+    padding: 0 0.3rem;
+    margin-left: 0.15rem;
+    border-radius: 999px;
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.language-badge.cpp .language-badge-count { background-color: #005bac; }
+.language-badge.java .language-badge-count { background-color: #c7511f; }
+.language-badge.python .language-badge-count { background-color: #3572a5; }
+
 /* Problem actions */
 .problem-actions {
     flex: 0 0 auto;
