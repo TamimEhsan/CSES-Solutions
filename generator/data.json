@@ -7,146 +7,161 @@
         {
           "id": "weird-algorithm",
           "name": "Weird Algorithm",
-          "tags": ["Bruteforce"],
-          "link": "https://cses.fi/problemset/task/weird-20algorithm"
+          "tags": [
+            "Bruteforce"
+          ],
+          "link": "https://cses.fi/problemset/task/1068"
         },
         {
           "id": "missing-number",
           "name": "Missing Number",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/missing-20number"
+          "tags": [
+            "Mathematics",
+            "/",
+            "Sorting"
+          ],
+          "link": "https://cses.fi/problemset/task/1083"
         },
         {
           "id": "repetitions",
           "name": "Repetitions",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/repetitions"
+          "link": "https://cses.fi/problemset/task/1069"
         },
         {
           "id": "increasing-array",
           "name": "Increasing Array",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/increasing-20array"
+          "link": "https://cses.fi/problemset/task/1094"
         },
         {
           "id": "permutations",
           "name": "Permutations",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/permutations"
+          "link": "https://cses.fi/problemset/task/1070"
         },
         {
           "id": "number-spiral",
           "name": "Number Spiral",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/number-20spiral"
+          "link": "https://cses.fi/problemset/task/1071"
         },
         {
           "id": "two-knights",
           "name": "Two Knights",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/two-20knights"
+          "link": "https://cses.fi/problemset/task/1072"
         },
         {
           "id": "two-sets",
           "name": "Two Sets",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/two-20sets"
+          "link": "https://cses.fi/problemset/task/1092"
         },
         {
           "id": "bit-strings",
           "name": "Bit Strings",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/bit-20strings"
+          "link": "https://cses.fi/problemset/task/1617"
         },
         {
           "id": "trailing-zeros",
           "name": "Trailing Zeros",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/trailing-20zeros"
+          "link": "https://cses.fi/problemset/task/1618"
         },
         {
           "id": "coin-piles",
           "name": "Coin Piles",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/coin-20piles"
+          "link": "https://cses.fi/problemset/task/1754"
         },
         {
           "id": "palindrome-reorder",
           "name": "Palindrome Reorder",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/palindrome-20reorder"
+          "link": "https://cses.fi/problemset/task/1755"
         },
         {
           "id": "gray-code",
           "name": "Gray Code",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/gray-20code"
+          "link": "https://cses.fi/problemset/task/2205"
         },
         {
           "id": "tower-of-hanoi",
           "name": "Tower of Hanoi",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/tower-20of-20hanoi"
+          "link": "https://cses.fi/problemset/task/2165"
         },
         {
           "id": "creating-strings",
           "name": "Creating Strings",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/creating-20strings"
+          "link": "https://cses.fi/problemset/task/1622"
         },
         {
           "id": "apple-division",
           "name": "Apple Division",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/apple-20division"
+          "link": "https://cses.fi/problemset/task/1623"
         },
         {
           "id": "chessboard-and-queens",
           "name": "Chessboard and Queens",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/chessboard-20and-20queens"
+          "link": "https://cses.fi/problemset/task/1624"
         },
         {
           "id": "raab-game-i",
           "name": "Raab Game I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/raab-20game-20i"
+          "link": "https://cses.fi/problemset/task/3399"
         },
         {
           "id": "mex-grid-construction",
           "name": "Mex Grid Construction",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/mex-20grid-20construction"
+          "tags": [
+            "Brute Force"
+          ],
+          "link": "https://cses.fi/problemset/task/3419"
         },
         {
           "id": "knight-moves-grid",
           "name": "Knight Moves Grid",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/knight-20moves-20grid"
+          "tags": [
+            "BFS"
+          ],
+          "link": "https://cses.fi/problemset/task/3217"
         },
         {
           "id": "grid-coloring-i",
           "name": "Grid Coloring I",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/grid-20coloring-20i"
+          "tags": [
+            "greedy"
+          ],
+          "link": "https://cses.fi/problemset/task/3311"
         },
         {
           "id": "digit-queries",
           "name": "Digit Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/digit-20queries"
+          "link": "https://cses.fi/problemset/task/2431"
         },
         {
           "id": "string-reorder",
           "name": "String Reorder",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/string-20reorder"
+          "tags": [
+            "greedy",
+            "constructive"
+          ],
+          "link": "https://cses.fi/problemset/task/1743"
         },
         {
           "id": "grid-path-description",
           "name": "Grid Path Description",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/grid-20path-20description"
+          "link": "https://cses.fi/problemset/task/1625"
         }
       ]
     },
@@ -158,223 +173,222 @@
           "id": "distinct-numbers",
           "name": "Distinct Numbers",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20numbers"
+          "link": "https://cses.fi/problemset/task/1621"
         },
         {
           "id": "apartments",
           "name": "Apartments",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/apartments"
+          "link": "https://cses.fi/problemset/task/1084"
         },
         {
           "id": "ferris-wheel",
           "name": "Ferris Wheel",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/ferris-20wheel"
+          "link": "https://cses.fi/problemset/task/1090"
         },
         {
           "id": "concert-tickets",
           "name": "Concert Tickets",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/concert-20tickets"
+          "link": "https://cses.fi/problemset/task/1091"
         },
         {
           "id": "restaurant-customers",
           "name": "Restaurant Customers",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/restaurant-20customers"
+          "link": "https://cses.fi/problemset/task/1619"
         },
         {
           "id": "movie-festival",
           "name": "Movie Festival",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/movie-20festival"
+          "link": "https://cses.fi/problemset/task/1629"
         },
         {
           "id": "sum-of-two-values",
           "name": "Sum of Two Values",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sum-20of-20two-20values"
+          "link": "https://cses.fi/problemset/task/1640"
         },
         {
           "id": "maximum-subarray-sum",
           "name": "Maximum Subarray Sum",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/maximum-20subarray-20sum"
+          "link": "https://cses.fi/problemset/task/1643"
         },
         {
           "id": "stick-lengths",
           "name": "Stick Lengths",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/stick-20lengths"
+          "link": "https://cses.fi/problemset/task/1074"
         },
         {
           "id": "missing-coin-sum",
           "name": "Missing Coin Sum",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/missing-20coin-20sum"
+          "link": "https://cses.fi/problemset/task/2183"
         },
         {
           "id": "collecting-numbers",
           "name": "Collecting Numbers",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/collecting-20numbers"
+          "link": "https://cses.fi/problemset/task/2216"
         },
         {
           "id": "collecting-numbers-ii",
           "name": "Collecting Numbers II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/collecting-20numbers-20ii"
+          "link": "https://cses.fi/problemset/task/2217"
         },
         {
           "id": "playlist",
           "name": "Playlist",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/playlist"
+          "link": "https://cses.fi/problemset/task/1141"
         },
         {
           "id": "towers",
           "name": "Towers",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/towers"
+          "link": "https://cses.fi/problemset/task/1073"
         },
         {
           "id": "traffic-lights",
           "name": "Traffic Lights",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/traffic-20lights"
+          "link": "https://cses.fi/problemset/task/1163"
         },
         {
           "id": "distinct-values-subarrays",
           "name": "Distinct Values Subarrays",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20values-20subarrays"
+          "tags": [
+            "Counting"
+          ],
+          "link": "https://cses.fi/problemset/task/3420"
         },
         {
           "id": "distinct-values-subsequences",
           "name": "Distinct Values Subsequences",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20values-20subsequences"
+          "tags": [
+            "Counting"
+          ],
+          "link": "https://cses.fi/problemset/task/3421"
         },
         {
           "id": "josephus-problem-i",
           "name": "Josephus Problem I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/josephus-20problem-20i"
+          "link": "https://cses.fi/problemset/task/2162"
         },
         {
           "id": "josephus-problem-ii",
           "name": "Josephus Problem II",
           "tags": [
-            "ost"
+            "OST"
           ],
-          "link": "https://cses.fi/problemset/task/josephus-20problem-20ii"
+          "link": "https://cses.fi/problemset/task/2163"
         },
         {
           "id": "nested-ranges-check",
           "name": "Nested Ranges Check",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/nested-20ranges-20check"
+          "link": "https://cses.fi/problemset/task/2168"
         },
         {
           "id": "nested-ranges-count",
           "name": "Nested Ranges Count",
           "tags": [
-            "point",
-            "update",
-            "range",
-            "sum"
+            "Point Update Range Sum"
           ],
-          "link": "https://cses.fi/problemset/task/nested-20ranges-20count"
+          "link": "https://cses.fi/problemset/task/2169"
         },
         {
           "id": "room-allocation",
           "name": "Room Allocation",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/room-20allocation"
+          "link": "https://cses.fi/problemset/task/1164"
         },
         {
           "id": "factory-machines",
           "name": "Factory Machines",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/factory-20machines"
+          "link": "https://cses.fi/problemset/task/1620"
         },
         {
           "id": "tasks-and-deadlines",
           "name": "Tasks and Deadlines",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/tasks-20and-20deadlines"
+          "link": "https://cses.fi/problemset/task/1630"
         },
         {
           "id": "reading-books",
           "name": "Reading Books",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/reading-20books"
+          "link": "https://cses.fi/problemset/task/1631"
         },
         {
           "id": "sum-of-three-values",
           "name": "Sum of Three Values",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sum-20of-20three-20values"
+          "link": "https://cses.fi/problemset/task/1641"
         },
         {
           "id": "sum-of-four-values",
           "name": "Sum of Four Values",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sum-20of-20four-20values"
+          "link": "https://cses.fi/problemset/task/1642"
         },
         {
           "id": "nearest-smaller-values",
           "name": "Nearest Smaller Values",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/nearest-20smaller-20values"
+          "link": "https://cses.fi/problemset/task/1645"
         },
         {
           "id": "subarray-sums-i",
           "name": "Subarray Sums I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/subarray-20sums-20i"
+          "link": "https://cses.fi/problemset/task/1660"
         },
         {
           "id": "subarray-sums-ii",
           "name": "Subarray Sums II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/subarray-20sums-20ii"
+          "link": "https://cses.fi/problemset/task/1661"
         },
         {
           "id": "subarray-divisibility",
           "name": "Subarray Divisibility",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/subarray-20divisibility"
+          "link": "https://cses.fi/problemset/task/1662"
         },
         {
           "id": "distinct-values-subarrays-ii",
           "name": "Distinct Values Subarrays II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20values-20subarrays-20ii"
+          "link": "https://cses.fi/problemset/task/2428"
         },
         {
           "id": "array-division",
           "name": "Array Division",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/array-20division"
+          "link": "https://cses.fi/problemset/task/1085"
         },
         {
           "id": "movie-festival-ii",
           "name": "Movie Festival II",
           "tags": [
-            "greedy",
-            "scheduling",
-            "binary",
-            "search"
+            "Greedy Scheduling",
+            "Binary Search"
           ],
-          "link": "https://cses.fi/problemset/task/movie-20festival-20ii"
+          "link": "https://cses.fi/problemset/task/1632"
         },
         {
           "id": "maximum-subarray-sum-ii",
           "name": "Maximum Subarray Sum II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/maximum-20subarray-20sum-20ii"
+          "link": "https://cses.fi/problemset/task/1644"
         }
       ]
     },
@@ -386,168 +400,165 @@
           "id": "dice-combinations",
           "name": "Dice Combinations",
           "tags": [
-            "coin",
-            "change",
-            "dp"
+            "Coin change DP"
           ],
-          "link": "https://cses.fi/problemset/task/dice-20combinations"
+          "link": "https://cses.fi/problemset/task/1633"
         },
         {
           "id": "minimizing-coins",
           "name": "Minimizing Coins",
           "tags": [
-            "coin",
-            "change",
-            "dp"
+            "Coin change DP"
           ],
-          "link": "https://cses.fi/problemset/task/minimizing-20coins"
+          "link": "https://cses.fi/problemset/task/1634"
         },
         {
           "id": "coin-combinations-i",
           "name": "Coin Combinations I",
           "tags": [
-            "coin",
-            "change",
-            "dp"
+            "Coin change DP"
           ],
-          "link": "https://cses.fi/problemset/task/coin-20combinations-20i"
+          "link": "https://cses.fi/problemset/task/1635"
         },
         {
           "id": "coin-combinations-ii",
           "name": "Coin Combinations II",
           "tags": [
-            "coin",
-            "change",
-            "dp"
+            "Coin change DP"
           ],
-          "link": "https://cses.fi/problemset/task/coin-20combinations-20ii"
+          "link": "https://cses.fi/problemset/task/1636"
         },
         {
           "id": "removing-digits",
           "name": "Removing Digits",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/removing-20digits"
+          "link": "https://cses.fi/problemset/task/1637"
         },
         {
           "id": "grid-paths-i",
           "name": "Grid Paths I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/grid-20paths-20i"
+          "link": "https://cses.fi/problemset/task/1638"
         },
         {
           "id": "book-shop",
           "name": "Book Shop",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/book-20shop"
+          "link": "https://cses.fi/problemset/task/1158"
         },
         {
           "id": "array-description",
           "name": "Array Description",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/array-20description"
+          "link": "https://cses.fi/problemset/task/1746"
         },
         {
           "id": "counting-towers",
           "name": "Counting Towers",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20towers"
+          "link": "https://cses.fi/problemset/task/2413"
         },
         {
           "id": "edit-distance",
           "name": "Edit Distance",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/edit-20distance"
+          "link": "https://cses.fi/problemset/task/1639"
         },
         {
           "id": "longest-common-subsequence",
           "name": "Longest Common Subsequence",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/longest-20common-20subsequence"
+          "tags": [
+            "LCS"
+          ],
+          "link": "https://cses.fi/problemset/task/3403"
         },
         {
           "id": "rectangle-cutting",
           "name": "Rectangle Cutting",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/rectangle-20cutting"
+          "link": "https://cses.fi/problemset/task/1744"
         },
         {
           "id": "minimal-grid-path",
           "name": "Minimal Grid Path",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/minimal-20grid-20path"
+          "tags": [
+            "BFS"
+          ],
+          "link": "https://cses.fi/problemset/task/3359"
         },
         {
           "id": "money-sums",
           "name": "Money Sums",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/money-20sums"
+          "link": "https://cses.fi/problemset/task/1745"
         },
         {
           "id": "removal-game",
           "name": "Removal Game",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/removal-20game"
+          "link": "https://cses.fi/problemset/task/1097"
         },
         {
           "id": "two-sets-ii",
           "name": "Two Sets II",
           "tags": [
-            "knapsack",
-            "dp"
+            "Knapsack DP"
           ],
-          "link": "https://cses.fi/problemset/task/two-20sets-20ii"
+          "link": "https://cses.fi/problemset/task/1093"
         },
         {
           "id": "mountain-range",
           "name": "Mountain Range",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/mountain-20range"
+          "tags": [
+            "Greedy",
+            "DP"
+          ],
+          "link": "https://cses.fi/problemset/task/3314"
         },
         {
           "id": "increasing-subsequence",
           "name": "Increasing Subsequence",
           "tags": [
-            "lis"
+            "LIS"
           ],
-          "link": "https://cses.fi/problemset/task/increasing-20subsequence"
+          "link": "https://cses.fi/problemset/task/1145"
         },
         {
           "id": "projects",
           "name": "Projects",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/projects"
+          "link": "https://cses.fi/problemset/task/1140"
         },
         {
           "id": "elevator-rides",
           "name": "Elevator Rides",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/elevator-20rides"
+          "tags": [
+            "Bitmask DP"
+          ],
+          "link": "https://cses.fi/problemset/task/1653"
         },
         {
           "id": "counting-tilings",
           "name": "Counting Tilings",
           "tags": [
-            "broken",
-            "profile",
-            "dp",
-            "bitmask"
+            "Broken Profile DP",
+            "Bitmask"
           ],
-          "link": "https://cses.fi/problemset/task/counting-20tilings"
+          "link": "https://cses.fi/problemset/task/2181"
         },
         {
           "id": "counting-numbers",
           "name": "Counting Numbers",
           "tags": [
-            "digit",
-            "dp"
+            "Digit Dp"
           ],
-          "link": "https://cses.fi/problemset/task/counting-20numbers"
+          "link": "https://cses.fi/problemset/task/2220"
         },
         {
           "id": "increasing-subsequence-ii",
           "name": "Increasing Subsequence II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/increasing-20subsequence-20ii"
+          "link": "https://cses.fi/problemset/task/1748"
         }
       ]
     },
@@ -559,363 +570,311 @@
           "id": "counting-rooms",
           "name": "Counting Rooms",
           "tags": [
-            "bfs"
+            "BFS"
           ],
-          "link": "https://cses.fi/problemset/task/counting-20rooms"
+          "link": "https://cses.fi/problemset/task/1192"
         },
         {
           "id": "labyrinth",
           "name": "Labyrinth",
           "tags": [
-            "bfs"
+            "BFS"
           ],
-          "link": "https://cses.fi/problemset/task/labyrinth"
+          "link": "https://cses.fi/problemset/task/1193"
         },
         {
           "id": "building-roads",
           "name": "Building Roads",
           "tags": [
-            "bfs",
-            "dfs",
-            "forest",
-            "counting"
+            "BFS",
+            "DFS",
+            "Forest Counting"
           ],
-          "link": "https://cses.fi/problemset/task/building-20roads"
+          "link": "https://cses.fi/problemset/task/1666"
         },
         {
           "id": "message-route",
           "name": "Message Route",
           "tags": [
-            "bfs"
+            "BFS"
           ],
-          "link": "https://cses.fi/problemset/task/message-20route"
+          "link": "https://cses.fi/problemset/task/1667"
         },
         {
           "id": "building-teams",
           "name": "Building Teams",
           "tags": [
-            "bicoloring",
-            "dfs"
+            "Bicoloring",
+            "DFS"
           ],
-          "link": "https://cses.fi/problemset/task/building-20teams"
+          "link": "https://cses.fi/problemset/task/1668"
         },
         {
           "id": "round-trip",
           "name": "Round Trip",
           "tags": [
-            "cycle",
-            "in",
-            "undirected",
-            "graph",
-            "dfs"
+            "Cycle in undirected graph",
+            "DFS"
           ],
-          "link": "https://cses.fi/problemset/task/round-20trip"
+          "link": "https://cses.fi/problemset/task/1669"
         },
         {
           "id": "monsters",
           "name": "Monsters",
           "tags": [
-            "bfs"
+            "BFS"
           ],
-          "link": "https://cses.fi/problemset/task/monsters"
+          "link": "https://cses.fi/problemset/task/1194"
         },
         {
           "id": "shortest-routes-i",
           "name": "Shortest Routes I",
           "tags": [
-            "single",
-            "source",
-            "shortest",
-            "path",
-            "dijkstra"
+            "Single Source Shortest Path",
+            "Dijkstra"
           ],
-          "link": "https://cses.fi/problemset/task/shortest-20routes-20i"
+          "link": "https://cses.fi/problemset/task/1671"
         },
         {
           "id": "shortest-routes-ii",
           "name": "Shortest Routes II",
           "tags": [
-            "all",
-            "pair",
-            "shortes",
-            "path",
-            "floyd",
-            "warshall"
+            "All Pair Shortes Path",
+            "Floyd Warshall"
           ],
-          "link": "https://cses.fi/problemset/task/shortest-20routes-20ii"
+          "link": "https://cses.fi/problemset/task/1672"
         },
         {
           "id": "high-score",
           "name": "High Score",
           "tags": [
-            "single",
-            "source",
-            "shortest",
-            "path",
-            "bellman",
-            "ford"
+            "Single Source Shortest Path",
+            "Bellman Ford"
           ],
-          "link": "https://cses.fi/problemset/task/high-20score"
+          "link": "https://cses.fi/problemset/task/1673"
         },
         {
           "id": "flight-discount",
           "name": "Flight Discount",
           "tags": [
-            "single",
-            "source",
-            "shortest",
-            "path",
-            "dijkstra"
+            "Single Source Shortest Path",
+            "Dijkstra"
           ],
-          "link": "https://cses.fi/problemset/task/flight-20discount"
+          "link": "https://cses.fi/problemset/task/1195"
         },
         {
           "id": "cycle-finding",
           "name": "Cycle Finding",
           "tags": [
-            "negative",
-            "cycle",
-            "bellman",
-            "ford"
+            "Negative Cycle",
+            "Bellman Ford"
           ],
-          "link": "https://cses.fi/problemset/task/cycle-20finding"
+          "link": "https://cses.fi/problemset/task/1197"
         },
         {
           "id": "flight-routes",
           "name": "Flight Routes",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/flight-20routes"
+          "tags": [
+            "Dijkstra"
+          ],
+          "link": "https://cses.fi/problemset/task/1196"
         },
         {
           "id": "round-trip-ii",
           "name": "Round Trip II",
           "tags": [
-            "dfs",
-            "cycle",
-            "in",
-            "directed",
-            "graph"
+            "DFS",
+            "Cycle in directed graph"
           ],
-          "link": "https://cses.fi/problemset/task/round-20trip-20ii"
+          "link": "https://cses.fi/problemset/task/1678"
         },
         {
           "id": "course-schedule",
           "name": "Course Schedule",
           "tags": [
-            "topological",
-            "sort"
+            "Topological Sort"
           ],
-          "link": "https://cses.fi/problemset/task/course-20schedule"
+          "link": "https://cses.fi/problemset/task/1679"
         },
         {
           "id": "longest-flight-route",
           "name": "Longest Flight Route",
           "tags": [
-            "topological",
-            "sort",
-            "dp"
+            "Topological Sort",
+            "DP"
           ],
-          "link": "https://cses.fi/problemset/task/longest-20flight-20route"
+          "link": "https://cses.fi/problemset/task/1680"
         },
         {
           "id": "game-routes",
           "name": "Game Routes",
           "tags": [
-            "topological",
-            "sort",
-            "dp"
+            "Topological Sort",
+            "DP"
           ],
-          "link": "https://cses.fi/problemset/task/game-20routes"
+          "link": "https://cses.fi/problemset/task/1681"
         },
         {
           "id": "investigation",
           "name": "Investigation",
           "tags": [
-            "dijkstra"
+            "Dijkstra"
           ],
-          "link": "https://cses.fi/problemset/task/investigation"
+          "link": "https://cses.fi/problemset/task/1202"
         },
         {
           "id": "planets-queries-i",
           "name": "Planets Queries I",
           "tags": [
-            "binary",
-            "lifting"
+            "Binary Lifting"
           ],
-          "link": "https://cses.fi/problemset/task/planets-20queries-20i"
+          "link": "https://cses.fi/problemset/task/1750"
         },
         {
           "id": "planets-queries-ii",
           "name": "Planets Queries II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/planets-20queries-20ii"
+          "link": "https://cses.fi/problemset/task/1160"
         },
         {
           "id": "planets-cycles",
           "name": "Planets Cycles",
           "tags": [
-            "dfs"
+            "DFS"
           ],
-          "link": "https://cses.fi/problemset/task/planets-20cycles"
+          "link": "https://cses.fi/problemset/task/1751"
         },
         {
           "id": "road-reparation",
           "name": "Road Reparation",
           "tags": [
-            "minimum",
-            "spanning",
-            "tree",
-            "kruskal"
+            "Minimum Spanning Tree",
+            "Kruskal"
           ],
-          "link": "https://cses.fi/problemset/task/road-20reparation"
+          "link": "https://cses.fi/problemset/task/1675"
         },
         {
           "id": "road-construction",
           "name": "Road Construction",
           "tags": [
-            "dsu"
+            "DSU"
           ],
-          "link": "https://cses.fi/problemset/task/road-20construction"
+          "link": "https://cses.fi/problemset/task/1676"
         },
         {
           "id": "flight-routes-check",
           "name": "Flight Routes Check",
           "tags": [
-            "strongly",
-            "connected",
-            "components"
+            "Strongly Connected Components"
           ],
-          "link": "https://cses.fi/problemset/task/flight-20routes-20check"
+          "link": "https://cses.fi/problemset/task/1682"
         },
         {
           "id": "planets-and-kingdoms",
           "name": "Planets and Kingdoms",
           "tags": [
-            "strongly",
-            "connected",
-            "components"
+            "Strongly Connected Components"
           ],
-          "link": "https://cses.fi/problemset/task/planets-20and-20kingdoms"
+          "link": "https://cses.fi/problemset/task/1683"
         },
         {
           "id": "giant-pizza",
           "name": "Giant Pizza",
           "tags": [
-            "2-sat"
+            "2-SAT"
           ],
-          "link": "https://cses.fi/problemset/task/giant-20pizza"
+          "link": "https://cses.fi/problemset/task/1684"
         },
         {
           "id": "coin-collector",
           "name": "Coin Collector",
           "tags": [
-            "condensation",
-            "graph",
-            "topological",
-            "sort",
-            "dp"
+            "Condensation Graph",
+            "Topological Sort",
+            "DP"
           ],
-          "link": "https://cses.fi/problemset/task/coin-20collector"
+          "link": "https://cses.fi/problemset/task/1686"
         },
         {
           "id": "mail-delivery",
           "name": "Mail Delivery",
           "tags": [
-            "euler",
-            "tour",
-            "-",
-            "undirected"
+            "Euler Tour - Undirected"
           ],
-          "link": "https://cses.fi/problemset/task/mail-20delivery"
+          "link": "https://cses.fi/problemset/task/1691"
         },
         {
           "id": "de-bruijn-sequence",
           "name": "De Bruijn Sequence",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/de-20bruijn-20sequence"
+          "tags": [
+            "De Bruijn Sequence"
+          ],
+          "link": "https://cses.fi/problemset/task/1692"
         },
         {
           "id": "teleporters-path",
           "name": "Teleporters Path",
           "tags": [
-            "euler",
-            "path",
-            "-",
-            "directed"
+            "Euler Path - Directed"
           ],
-          "link": "https://cses.fi/problemset/task/teleporters-20path"
+          "link": "https://cses.fi/problemset/task/1693"
         },
         {
           "id": "hamiltonian-flights",
           "name": "Hamiltonian Flights",
           "tags": [
-            "hamiltonian",
-            "path",
-            "bitmask",
-            "dp"
+            "Hamiltonian Path",
+            "Bitmask DP"
           ],
-          "link": "https://cses.fi/problemset/task/hamiltonian-20flights"
+          "link": "https://cses.fi/problemset/task/1690"
         },
         {
           "id": "knight-s-tour",
           "name": "Knight's Tour",
           "tags": [
-            "hamiltonian",
-            "path",
-            "heuristics"
+            "Hamiltonian Path",
+            "Heuristics"
           ],
-          "link": "https://cses.fi/problemset/task/knight-s-20tour"
+          "link": "https://cses.fi/problemset/task/1689"
         },
         {
           "id": "download-speed",
           "name": "Download Speed",
           "tags": [
-            "max",
-            "flow",
-            "min",
-            "cut",
-            "push",
-            "relabel",
-            "dinic"
+            "Max Flow Min Cut",
+            "Push Relabel",
+            "Dinic"
           ],
-          "link": "https://cses.fi/problemset/task/download-20speed"
+          "link": "https://cses.fi/problemset/task/1694"
         },
         {
           "id": "police-chase",
           "name": "Police Chase",
           "tags": [
-            "max",
-            "flow",
-            "min",
-            "cut",
-            "push",
-            "relabel"
+            "Max Flow Min Cut",
+            "Push Relabel"
           ],
-          "link": "https://cses.fi/problemset/task/police-20chase"
+          "link": "https://cses.fi/problemset/task/1695"
         },
         {
           "id": "school-dance",
           "name": "School Dance",
           "tags": [
-            "max",
-            "flowbipartite",
-            "matching",
-            "hopkroft",
-            "carp"
+            "Max Flow",
+            "Bipartite Matching",
+            "Hopkroft Carp"
           ],
-          "link": "https://cses.fi/problemset/task/school-20dance"
+          "link": "https://cses.fi/problemset/task/1696"
         },
         {
           "id": "distinct-routes",
           "name": "Distinct Routes",
           "tags": [
-            "max",
-            "flow",
-            "dinic",
-            "path",
-            "reconstruction"
+            "Max Flow",
+            "Dinic",
+            "Path reconstruction"
           ],
-          "link": "https://cses.fi/problemset/task/distinct-20routes"
+          "link": "https://cses.fi/problemset/task/1711"
         }
       ]
     },
@@ -927,170 +886,172 @@
           "id": "static-range-sum-queries",
           "name": "Static Range Sum Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/static-20range-20sum-20queries"
+          "link": "https://cses.fi/problemset/task/1646"
         },
         {
           "id": "static-range-minimum-queries",
           "name": "Static Range Minimum Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/static-20range-20minimum-20queries"
+          "link": "https://cses.fi/problemset/task/1647"
         },
         {
           "id": "dynamic-range-sum-queries",
           "name": "Dynamic Range Sum Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/dynamic-20range-20sum-20queries"
+          "link": "https://cses.fi/problemset/task/1648"
         },
         {
           "id": "dynamic-range-minimum-queries",
           "name": "Dynamic Range Minimum Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/dynamic-20range-20minimum-20queries"
+          "link": "https://cses.fi/problemset/task/1649"
         },
         {
           "id": "range-xor-queries",
           "name": "Range Xor Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/range-20xor-20queries"
+          "link": "https://cses.fi/problemset/task/1650"
         },
         {
           "id": "range-update-queries",
           "name": "Range Update Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/range-20update-20queries"
+          "link": "https://cses.fi/problemset/task/1651"
         },
         {
           "id": "forest-queries",
           "name": "Forest Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/forest-20queries"
+          "link": "https://cses.fi/problemset/task/1652"
         },
         {
           "id": "hotel-queries",
           "name": "Hotel Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/hotel-20queries"
+          "link": "https://cses.fi/problemset/task/1143"
         },
         {
           "id": "list-removals",
           "name": "List Removals",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/list-20removals"
+          "link": "https://cses.fi/problemset/task/1749"
         },
         {
           "id": "salary-queries",
           "name": "Salary Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/salary-20queries"
+          "link": "https://cses.fi/problemset/task/1144"
         },
         {
           "id": "prefix-sum-queries",
           "name": "Prefix Sum Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/prefix-20sum-20queries"
+          "link": "https://cses.fi/problemset/task/2166"
         },
         {
           "id": "pizzeria-queries",
           "name": "Pizzeria Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/pizzeria-20queries"
+          "link": "https://cses.fi/problemset/task/2206"
         },
         {
           "id": "visible-buildings-queries",
           "name": "Visible Buildings Queries",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/visible-20buildings-20queries"
+          "tags": [
+            "Binary Lifting"
+          ],
+          "link": "https://cses.fi/problemset/task/3304"
         },
         {
           "id": "range-interval-queries",
           "name": "Range Interval Queries",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/range-20interval-20queries"
+          "tags": [
+            "Merge Sort Tree"
+          ],
+          "link": "https://cses.fi/problemset/task/3163"
         },
         {
           "id": "subarray-sum-queries",
           "name": "Subarray Sum Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/subarray-20sum-20queries"
+          "link": "https://cses.fi/problemset/task/1190"
         },
         {
           "id": "subarray-sum-queries-ii",
           "name": "Subarray Sum Queries II",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/subarray-20sum-20queries-20ii"
+          "tags": [
+            "Segment tree"
+          ],
+          "link": "https://cses.fi/problemset/task/3226"
         },
         {
           "id": "distinct-values-queries",
           "name": "Distinct Values Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20values-20queries"
+          "link": "https://cses.fi/problemset/task/1734"
         },
         {
           "id": "distinct-values-queries-ii",
           "name": "Distinct Values Queries II",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20values-20queries-20ii"
+          "tags": [
+            "Segment Tree"
+          ],
+          "link": "https://cses.fi/problemset/task/3356"
         },
         {
           "id": "increasing-array-queries",
           "name": "Increasing Array Queries",
           "tags": [
-            "segment",
-            "tree",
-            "tree",
-            "walking"
+            "Segment tree",
+            "Tree walking"
           ],
-          "link": "https://cses.fi/problemset/task/increasing-20array-20queries"
+          "link": "https://cses.fi/problemset/task/2416"
         },
         {
           "id": "movie-festival-queries",
           "name": "Movie Festival Queries",
           "tags": [
-            "greedy",
-            "scheduling",
-            "rmq",
-            "binary",
-            "lifting"
+            "Greedy Scheduling",
+            "RMQ",
+            "Binary Lifting"
           ],
-          "link": "https://cses.fi/problemset/task/movie-20festival-20queries"
+          "link": "https://cses.fi/problemset/task/1664"
         },
         {
           "id": "forest-queries-ii",
           "name": "Forest Queries II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/forest-20queries-20ii"
+          "link": "https://cses.fi/problemset/task/1739"
         },
         {
           "id": "range-updates-and-sums",
           "name": "Range Updates and Sums",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/range-20updates-20and-20sums"
+          "link": "https://cses.fi/problemset/task/1735"
         },
         {
           "id": "polynomial-queries",
           "name": "Polynomial Queries",
           "tags": [
-            "lazy",
-            "segment",
-            "tree"
+            "Lazy Segment Tree"
           ],
-          "link": "https://cses.fi/problemset/task/polynomial-20queries"
+          "link": "https://cses.fi/problemset/task/1736"
         },
         {
           "id": "range-queries-and-copies",
           "name": "Range Queries and Copies",
           "tags": [
-            "persistent",
-            "segment",
-            "tree"
+            "Persistent Segment Tree"
           ],
-          "link": "https://cses.fi/problemset/task/range-20queries-20and-20copies"
+          "link": "https://cses.fi/problemset/task/1737"
         },
         {
           "id": "missing-coin-sum-queries",
           "name": "Missing Coin Sum Queries",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/missing-20coin-20sum-20queries"
+          "tags": [
+            "Iterative Segment Tree"
+          ],
+          "link": "https://cses.fi/problemset/task/2184"
         }
       ]
     },
@@ -1102,145 +1063,136 @@
           "id": "subordinates",
           "name": "Subordinates",
           "tags": [
-            "subtree",
-            "dp"
+            "Subtree DP"
           ],
-          "link": "https://cses.fi/problemset/task/subordinates"
+          "link": "https://cses.fi/problemset/task/1674"
         },
         {
           "id": "tree-matching",
           "name": "Tree Matching",
           "tags": [
-            "tree",
-            "dp"
+            "Tree DP"
           ],
-          "link": "https://cses.fi/problemset/task/tree-20matching"
+          "link": "https://cses.fi/problemset/task/1130"
         },
         {
           "id": "tree-diameter",
           "name": "Tree Diameter",
           "tags": [
-            "tree",
-            "diameter"
+            "Tree Diameter"
           ],
-          "link": "https://cses.fi/problemset/task/tree-20diameter"
+          "link": "https://cses.fi/problemset/task/1131"
         },
         {
           "id": "tree-distances-i",
           "name": "Tree Distances I",
           "tags": [
-            "tree",
-            "diameter"
+            "Tree Diameter"
           ],
-          "link": "https://cses.fi/problemset/task/tree-20distances-20i"
+          "link": "https://cses.fi/problemset/task/1132"
         },
         {
           "id": "tree-distances-ii",
           "name": "Tree Distances II",
           "tags": [
-            "tree",
-            "rerooting",
-            "dp"
+            "Tree Rerooting DP"
           ],
-          "link": "https://cses.fi/problemset/task/tree-20distances-20ii"
+          "link": "https://cses.fi/problemset/task/1133"
         },
         {
           "id": "company-queries-i",
           "name": "Company Queries I",
           "tags": [
-            "binary",
-            "lifting"
+            "Binary Lifting"
           ],
-          "link": "https://cses.fi/problemset/task/company-20queries-20i"
+          "link": "https://cses.fi/problemset/task/1687"
         },
         {
           "id": "company-queries-ii",
           "name": "Company Queries II",
           "tags": [
-            "lca"
+            "LCA"
           ],
-          "link": "https://cses.fi/problemset/task/company-20queries-20ii"
+          "link": "https://cses.fi/problemset/task/1688"
         },
         {
           "id": "distance-queries",
           "name": "Distance Queries",
           "tags": [
-            "lca"
+            "LCA"
           ],
-          "link": "https://cses.fi/problemset/task/distance-20queries"
+          "link": "https://cses.fi/problemset/task/1135"
         },
         {
           "id": "counting-paths",
           "name": "Counting Paths",
           "tags": [
-            "hld"
+            "HLD"
           ],
-          "link": "https://cses.fi/problemset/task/counting-20paths"
+          "link": "https://cses.fi/problemset/task/1136"
         },
         {
           "id": "subtree-queries",
           "name": "Subtree Queries",
           "tags": [
-            "hld"
+            "HLD"
           ],
-          "link": "https://cses.fi/problemset/task/subtree-20queries"
+          "link": "https://cses.fi/problemset/task/1137"
         },
         {
           "id": "path-queries",
           "name": "Path Queries",
           "tags": [
-            "hld"
+            "HLD"
           ],
-          "link": "https://cses.fi/problemset/task/path-20queries"
+          "link": "https://cses.fi/problemset/task/1138"
         },
         {
           "id": "path-queries-ii",
           "name": "Path Queries II",
           "tags": [
-            "hld"
+            "HLD"
           ],
-          "link": "https://cses.fi/problemset/task/path-20queries-20ii"
+          "link": "https://cses.fi/problemset/task/2134"
         },
         {
           "id": "distinct-colors",
           "name": "Distinct Colors",
           "tags": [
-            "mo",
-            "on",
-            "tree",
-            "-",
-            "sack",
-            "small",
-            "to",
-            "large"
+            "MO on Tree",
+            "/",
+            "Sack",
+            "Small to Large"
           ],
-          "link": "https://cses.fi/problemset/task/distinct-20colors"
+          "link": "https://cses.fi/problemset/task/1139"
         },
         {
           "id": "finding-a-centroid",
           "name": "Finding a Centroid",
           "tags": [
-            "centroid"
+            "Centroid"
           ],
-          "link": "https://cses.fi/problemset/task/finding-20a-20centroid"
+          "link": "https://cses.fi/problemset/task/2079"
         },
         {
           "id": "fixed-length-paths-i",
           "name": "Fixed-Length Paths I",
           "tags": [
-            "centroid",
-            "decomposition"
+            "Centroid Decomposition",
+            "/",
+            "Small to Large"
           ],
-          "link": "https://cses.fi/problemset/task/fixed-length-20paths-20i"
+          "link": "https://cses.fi/problemset/task/2080"
         },
         {
           "id": "fixed-length-paths-ii",
           "name": "Fixed-Length Paths II",
           "tags": [
-            "centroid",
-            "decomposition"
+            "Centroid Decomposition",
+            "/",
+            "Small to Large"
           ],
-          "link": "https://cses.fi/problemset/task/fixed-length-20paths-20ii"
+          "link": "https://cses.fi/problemset/task/2081"
         }
       ]
     },
@@ -1252,226 +1204,227 @@
           "id": "josephus-queries",
           "name": "Josephus Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/josephus-20queries"
+          "link": "https://cses.fi/problemset/task/2164"
         },
         {
           "id": "exponentiation",
           "name": "Exponentiation",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/exponentiation"
+          "link": "https://cses.fi/problemset/task/1095"
         },
         {
           "id": "exponentiation-ii",
           "name": "Exponentiation II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/exponentiation-20ii"
+          "link": "https://cses.fi/problemset/task/1712"
         },
         {
           "id": "counting-divisors",
           "name": "Counting Divisors",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20divisors"
+          "link": "https://cses.fi/problemset/task/1713"
         },
         {
           "id": "common-divisors",
           "name": "Common Divisors",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/common-20divisors"
+          "link": "https://cses.fi/problemset/task/1081"
         },
         {
           "id": "sum-of-divisors",
           "name": "Sum of Divisors",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sum-20of-20divisors"
+          "link": "https://cses.fi/problemset/task/1082"
         },
         {
           "id": "divisor-analysis",
           "name": "Divisor Analysis",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/divisor-20analysis"
+          "link": "https://cses.fi/problemset/task/2182"
         },
         {
           "id": "prime-multiples",
           "name": "Prime Multiples",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/prime-20multiples"
+          "link": "https://cses.fi/problemset/task/2185"
         },
         {
           "id": "counting-coprime-pairs",
           "name": "Counting Coprime Pairs",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20coprime-20pairs"
+          "link": "https://cses.fi/problemset/task/2417"
         },
         {
           "id": "next-prime",
           "name": "Next Prime",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/next-20prime"
+          "tags": [
+            "Segmented Sieve"
+          ],
+          "link": "https://cses.fi/problemset/task/3396"
         },
         {
           "id": "binomial-coefficients",
           "name": "Binomial Coefficients",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/binomial-20coefficients"
+          "link": "https://cses.fi/problemset/task/1079"
         },
         {
           "id": "creating-strings-ii",
           "name": "Creating Strings II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/creating-20strings-20ii"
+          "link": "https://cses.fi/problemset/task/1715"
         },
         {
           "id": "distributing-apples",
           "name": "Distributing Apples",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/distributing-20apples"
+          "link": "https://cses.fi/problemset/task/1716"
         },
         {
           "id": "christmas-party",
           "name": "Christmas Party",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/christmas-20party"
+          "link": "https://cses.fi/problemset/task/1717"
         },
         {
           "id": "permutation-order",
           "name": "Permutation Order",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/permutation-20order"
+          "link": "https://cses.fi/problemset/task/3397"
         },
         {
           "id": "permutation-rounds",
           "name": "Permutation Rounds",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/permutation-20rounds"
+          "link": "https://cses.fi/problemset/task/3398"
         },
         {
           "id": "bracket-sequences-i",
           "name": "Bracket Sequences I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/bracket-20sequences-20i"
+          "link": "https://cses.fi/problemset/task/2064"
         },
         {
           "id": "bracket-sequences-ii",
           "name": "Bracket Sequences II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/bracket-20sequences-20ii"
+          "link": "https://cses.fi/problemset/task/2187"
         },
         {
           "id": "counting-necklaces",
           "name": "Counting Necklaces",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20necklaces"
+          "link": "https://cses.fi/problemset/task/2209"
         },
         {
           "id": "counting-grids",
           "name": "Counting Grids",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20grids"
+          "link": "https://cses.fi/problemset/task/2210"
         },
         {
           "id": "fibonacci-numbers",
           "name": "Fibonacci Numbers",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/fibonacci-20numbers"
+          "link": "https://cses.fi/problemset/task/1722"
         },
         {
           "id": "throwing-dice",
           "name": "Throwing Dice",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/throwing-20dice"
+          "link": "https://cses.fi/problemset/task/1096"
         },
         {
           "id": "graph-paths-i",
           "name": "Graph Paths I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/graph-20paths-20i"
+          "link": "https://cses.fi/problemset/task/1723"
         },
         {
           "id": "graph-paths-ii",
           "name": "Graph Paths II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/graph-20paths-20ii"
+          "link": "https://cses.fi/problemset/task/1724"
         },
         {
           "id": "system-of-linear-equations",
           "name": "System of Linear Equations",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/system-20of-20linear-20equations"
+          "link": "https://cses.fi/problemset/task/3154"
         },
         {
           "id": "sum-of-four-squares",
           "name": "Sum of Four Squares",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sum-20of-20four-20squares"
+          "link": "https://cses.fi/problemset/task/3355"
         },
         {
           "id": "triangle-number-sums",
           "name": "Triangle Number Sums",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/triangle-20number-20sums"
+          "link": "https://cses.fi/problemset/task/3406"
         },
         {
           "id": "dice-probability",
           "name": "Dice Probability",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/dice-20probability"
+          "link": "https://cses.fi/problemset/task/1725"
         },
         {
           "id": "moving-robots",
           "name": "Moving Robots",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/moving-20robots"
+          "link": "https://cses.fi/problemset/task/1726"
         },
         {
           "id": "candy-lottery",
           "name": "Candy Lottery",
           "tags": [
-            "expected",
-            "value"
+            "Expected Value"
           ],
-          "link": "https://cses.fi/problemset/task/candy-20lottery"
+          "link": "https://cses.fi/problemset/task/1727"
         },
         {
           "id": "inversion-probability",
           "name": "Inversion Probability",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/inversion-20probability"
+          "link": "https://cses.fi/problemset/task/1728"
         },
         {
           "id": "stick-game",
           "name": "Stick Game",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/stick-20game"
+          "link": "https://cses.fi/problemset/task/1729"
         },
         {
           "id": "nim-game-i",
           "name": "Nim Game I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/nim-20game-20i"
+          "link": "https://cses.fi/problemset/task/1730"
         },
         {
           "id": "nim-game-ii",
           "name": "Nim Game II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/nim-20game-20ii"
+          "link": "https://cses.fi/problemset/task/1098"
         },
         {
           "id": "stair-game",
           "name": "Stair Game",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/stair-20game"
+          "link": "https://cses.fi/problemset/task/1099"
         },
         {
           "id": "grundy-s-game",
           "name": "Grundy's Game",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/grundy-s-20game"
+          "link": "https://cses.fi/problemset/task/2207"
         },
         {
           "id": "another-game",
           "name": "Another Game",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/another-20game"
+          "link": "https://cses.fi/problemset/task/2208"
         }
       ]
     },
@@ -1483,173 +1436,159 @@
           "id": "word-combinations",
           "name": "Word Combinations",
           "tags": [
-            "trie",
-            "dp"
+            "Trie",
+            "DP"
           ],
-          "link": "https://cses.fi/problemset/task/word-20combinations"
+          "link": "https://cses.fi/problemset/task/1731"
         },
         {
           "id": "string-matching",
           "name": "String Matching",
           "tags": [
-            "suffix",
-            "array",
-            "-",
-            "hashing"
+            "Suffix array",
+            "/",
+            "Hashing"
           ],
-          "link": "https://cses.fi/problemset/task/string-20matching"
+          "link": "https://cses.fi/problemset/task/1753"
         },
         {
           "id": "finding-borders",
           "name": "Finding Borders",
           "tags": [
-            "z",
-            "function",
-            "prefix",
-            "function",
-            "-",
-            "hashing"
+            "Z function",
+            "Prefix function",
+            "/",
+            "Hashing"
           ],
-          "link": "https://cses.fi/problemset/task/finding-20borders"
+          "link": "https://cses.fi/problemset/task/1732"
         },
         {
           "id": "finding-periods",
           "name": "Finding Periods",
           "tags": [
-            "z",
-            "function",
-            "prefix",
-            "function",
-            "-",
-            "hashing"
+            "Z function",
+            "Prefix function",
+            "/",
+            "Hashing"
           ],
-          "link": "https://cses.fi/problemset/task/finding-20periods"
+          "link": "https://cses.fi/problemset/task/1733"
         },
         {
           "id": "minimal-rotation",
           "name": "Minimal Rotation",
           "tags": [
-            "suffix",
-            "automata"
+            "Suffix Automata"
           ],
-          "link": "https://cses.fi/problemset/task/minimal-20rotation"
+          "link": "https://cses.fi/problemset/task/1110"
         },
         {
           "id": "longest-palindrome",
           "name": "Longest Palindrome",
           "tags": [
-            "manacher"
+            "Manacher"
           ],
-          "link": "https://cses.fi/problemset/task/longest-20palindrome"
+          "link": "https://cses.fi/problemset/task/1111"
         },
         {
           "id": "all-palindromes",
           "name": "All Palindromes",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/all-20palindromes"
+          "link": "https://cses.fi/problemset/task/3138"
         },
         {
           "id": "required-substring",
           "name": "Required Substring",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/required-20substring"
+          "link": "https://cses.fi/problemset/task/1112"
         },
         {
           "id": "palindrome-queries",
           "name": "Palindrome Queries",
           "tags": [
-            "range",
-            "sum",
-            "hashing"
+            "Range Sum",
+            "Hashing"
           ],
-          "link": "https://cses.fi/problemset/task/palindrome-20queries"
+          "link": "https://cses.fi/problemset/task/2420"
         },
         {
           "id": "finding-patterns",
           "name": "Finding Patterns",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/finding-20patterns"
+          "link": "https://cses.fi/problemset/task/2102"
         },
         {
           "id": "counting-patterns",
           "name": "Counting Patterns",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20patterns"
+          "link": "https://cses.fi/problemset/task/2103"
         },
         {
           "id": "pattern-positions",
           "name": "Pattern Positions",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/pattern-20positions"
+          "link": "https://cses.fi/problemset/task/2104"
         },
         {
           "id": "distinct-substrings",
           "name": "Distinct Substrings",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20substrings"
+          "link": "https://cses.fi/problemset/task/2105"
         },
         {
           "id": "distinct-subsequences",
           "name": "Distinct Subsequences",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20subsequences"
+          "link": "https://cses.fi/problemset/task/1149"
         },
         {
           "id": "repeating-substring",
           "name": "Repeating Substring",
           "tags": [
-            "hashing",
-            "binary",
-            "search"
+            "Hashing",
+            "Binary Search"
           ],
-          "link": "https://cses.fi/problemset/task/repeating-20substring"
+          "link": "https://cses.fi/problemset/task/2106"
         },
         {
           "id": "string-functions",
           "name": "String Functions",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/string-20functions"
+          "link": "https://cses.fi/problemset/task/2107"
         },
         {
           "id": "inverse-suffix-array",
           "name": "Inverse Suffix Array",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/inverse-20suffix-20array"
+          "link": "https://cses.fi/problemset/task/3225"
         },
         {
           "id": "string-transform",
           "name": "String Transform",
           "tags": [
-            "inverse",
-            "burrows",
-            "wheeler",
-            "transform"
+            "Inverse Burrows Wheeler Transform"
           ],
-          "link": "https://cses.fi/problemset/task/string-20transform"
+          "link": "https://cses.fi/problemset/task/1113"
         },
         {
           "id": "substring-order-i",
           "name": "Substring Order I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/substring-20order-20i"
+          "link": "https://cses.fi/problemset/task/2108"
         },
         {
           "id": "substring-order-ii",
           "name": "Substring Order II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/substring-20order-20ii"
+          "link": "https://cses.fi/problemset/task/2109"
         },
         {
           "id": "substring-distribution",
           "name": "Substring Distribution",
           "tags": [
-            "suffix",
-            "array",
-            "longest",
-            "common",
-            "prefix"
+            "Suffix Array",
+            "Longest Common Prefix"
           ],
-          "link": "https://cses.fi/problemset/task/substring-20distribution"
+          "link": "https://cses.fi/problemset/task/2110"
         }
       ]
     },
@@ -1660,112 +1599,110 @@
         {
           "id": "point-location-test",
           "name": "Point Location Test",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/point-20location-20test"
+          "tags": [
+            "Cross Product"
+          ],
+          "link": "https://cses.fi/problemset/task/2189"
         },
         {
           "id": "line-segment-intersection",
           "name": "Line Segment Intersection",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/line-20segment-20intersection"
+          "link": "https://cses.fi/problemset/task/2190"
         },
         {
           "id": "polygon-area",
           "name": "Polygon Area",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/polygon-20area"
+          "link": "https://cses.fi/problemset/task/2191"
         },
         {
           "id": "point-in-polygon",
           "name": "Point in Polygon",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/point-20in-20polygon"
+          "link": "https://cses.fi/problemset/task/2192"
         },
         {
           "id": "polygon-lattice-points",
           "name": "Polygon Lattice Points",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/polygon-20lattice-20points"
+          "link": "https://cses.fi/problemset/task/2193"
         },
         {
           "id": "minimum-euclidean-distance",
           "name": "Minimum Euclidean Distance",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/minimum-20euclidean-20distance"
+          "tags": [
+            "Divide and Conquer"
+          ],
+          "link": "https://cses.fi/problemset/task/2194"
         },
         {
           "id": "convex-hull",
           "name": "Convex Hull",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/convex-20hull"
+          "link": "https://cses.fi/problemset/task/2195"
         },
         {
           "id": "maximum-manhattan-distances",
           "name": "Maximum Manhattan Distances",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/maximum-20manhattan-20distances"
+          "tags": [
+            "Chebyshev Transformation"
+          ],
+          "link": "https://cses.fi/problemset/task/3410"
         },
         {
           "id": "all-manhattan-distances",
           "name": "All Manhattan Distances",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/all-20manhattan-20distances"
+          "tags": [
+            "Counting"
+          ],
+          "link": "https://cses.fi/problemset/task/3411"
         },
         {
           "id": "intersection-points",
           "name": "Intersection Points",
           "tags": [
-            "range",
-            "query",
-            "with",
-            "sweep",
-            "line"
+            "Range Query with Sweep Line"
           ],
-          "link": "https://cses.fi/problemset/task/intersection-20points"
+          "link": "https://cses.fi/problemset/task/1740"
         },
         {
           "id": "line-segments-trace-i",
           "name": "Line Segments Trace I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/line-20segments-20trace-20i"
+          "link": "https://cses.fi/problemset/task/3427"
         },
         {
           "id": "line-segments-trace-ii",
           "name": "Line Segments Trace II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/line-20segments-20trace-20ii"
+          "link": "https://cses.fi/problemset/task/3428"
         },
         {
           "id": "lines-and-queries-i",
           "name": "Lines and Queries I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/lines-20and-20queries-20i"
+          "link": "https://cses.fi/problemset/task/3429"
         },
         {
           "id": "lines-and-queries-ii",
           "name": "Lines and Queries II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/lines-20and-20queries-20ii"
+          "link": "https://cses.fi/problemset/task/3430"
         },
         {
           "id": "area-of-rectangles",
           "name": "Area of Rectangles",
           "tags": [
-            "range",
-            "query",
-            "and",
-            "update",
-            "with",
-            "sweep",
-            "line"
+            "Range Query and Update with Sweep Line"
           ],
-          "link": "https://cses.fi/problemset/task/area-20of-20rectangles"
+          "link": "https://cses.fi/problemset/task/1741"
         },
         {
           "id": "robot-path",
           "name": "Robot Path",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/robot-20path"
+          "link": "https://cses.fi/problemset/task/1742"
         }
       ]
     },
@@ -1777,214 +1714,191 @@
           "id": "meet-in-the-middle",
           "name": "Meet in the Middle",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/meet-20in-20the-20middle"
+          "link": "https://cses.fi/problemset/task/1628"
         },
         {
           "id": "hamming-distance",
           "name": "Hamming Distance",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/hamming-20distance"
+          "link": "https://cses.fi/problemset/task/2136"
         },
         {
           "id": "corner-subgrid-check",
           "name": "Corner Subgrid Check",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/corner-20subgrid-20check"
+          "link": "https://cses.fi/problemset/task/3360"
         },
         {
           "id": "corner-subgrid-count",
           "name": "Corner Subgrid Count",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/corner-20subgrid-20count"
+          "link": "https://cses.fi/problemset/task/2137"
         },
         {
           "id": "reachable-nodes",
           "name": "Reachable Nodes",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/reachable-20nodes"
+          "link": "https://cses.fi/problemset/task/2138"
         },
         {
           "id": "reachability-queries",
           "name": "Reachability Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/reachability-20queries"
+          "link": "https://cses.fi/problemset/task/2143"
         },
         {
           "id": "cut-and-paste",
           "name": "Cut and Paste",
           "tags": [
-            "implicit",
-            "treap"
+            "Implicit Treap"
           ],
-          "link": "https://cses.fi/problemset/task/cut-20and-20paste"
+          "link": "https://cses.fi/problemset/task/2072"
         },
         {
           "id": "substring-reversals",
           "name": "Substring Reversals",
           "tags": [
-            "implicit",
-            "treap"
+            "Implicit Treap"
           ],
-          "link": "https://cses.fi/problemset/task/substring-20reversals"
+          "link": "https://cses.fi/problemset/task/2073"
         },
         {
           "id": "reversals-and-sums",
           "name": "Reversals and Sums",
           "tags": [
-            "implicit",
-            "treap"
+            "Implicit Treap"
           ],
-          "link": "https://cses.fi/problemset/task/reversals-20and-20sums"
+          "link": "https://cses.fi/problemset/task/2074"
         },
         {
           "id": "necessary-roads",
           "name": "Necessary Roads",
           "tags": [
-            "bridges"
+            "Bridges"
           ],
-          "link": "https://cses.fi/problemset/task/necessary-20roads"
+          "link": "https://cses.fi/problemset/task/2076"
         },
         {
           "id": "necessary-cities",
           "name": "Necessary Cities",
           "tags": [
-            "articulation",
-            "points"
+            "Articulation Points"
           ],
-          "link": "https://cses.fi/problemset/task/necessary-20cities"
+          "link": "https://cses.fi/problemset/task/2077"
         },
         {
           "id": "eulerian-subgraphs",
           "name": "Eulerian Subgraphs",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/eulerian-20subgraphs"
+          "link": "https://cses.fi/problemset/task/2078"
         },
         {
           "id": "monster-game-i",
           "name": "Monster Game I",
           "tags": [
-            "dp",
-            "convex",
-            "hull",
-            "optimization"
+            "DP",
+            "Convex Hull Optimization"
           ],
-          "link": "https://cses.fi/problemset/task/monster-20game-20i"
+          "link": "https://cses.fi/problemset/task/2084"
         },
         {
           "id": "monster-game-ii",
           "name": "Monster Game II",
           "tags": [
-            "dp",
-            "convex",
-            "hull",
-            "optimization"
+            "DP",
+            "Convex Hull Optimization"
           ],
-          "link": "https://cses.fi/problemset/task/monster-20game-20ii"
+          "link": "https://cses.fi/problemset/task/2085"
         },
         {
           "id": "subarray-squares",
           "name": "Subarray Squares",
           "tags": [
-            "dp",
-            "convex",
-            "hull",
-            "optimization"
+            "DP",
+            "Convex Hull Optimization"
           ],
-          "link": "https://cses.fi/problemset/task/subarray-20squares"
+          "link": "https://cses.fi/problemset/task/2086"
         },
         {
           "id": "houses-and-schools",
           "name": "Houses and Schools",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/houses-20and-20schools"
+          "link": "https://cses.fi/problemset/task/2087"
         },
         {
           "id": "knuth-division",
           "name": "Knuth Division",
           "tags": [
-            "dp",
-            "knuth",
-            "optimization"
+            "DP",
+            "Knuth Optimization"
           ],
-          "link": "https://cses.fi/problemset/task/knuth-20division"
+          "link": "https://cses.fi/problemset/task/2088"
         },
         {
           "id": "apples-and-bananas",
           "name": "Apples and Bananas",
           "tags": [
-            "fft"
+            "FFT"
           ],
-          "link": "https://cses.fi/problemset/task/apples-20and-20bananas"
+          "link": "https://cses.fi/problemset/task/2111"
         },
         {
           "id": "one-bit-positions",
           "name": "One Bit Positions",
           "tags": [
-            "fft"
+            "FFT"
           ],
-          "link": "https://cses.fi/problemset/task/one-20bit-20positions"
+          "link": "https://cses.fi/problemset/task/2112"
         },
         {
           "id": "signal-processing",
           "name": "Signal Processing",
           "tags": [
-            "fft"
+            "FFT"
           ],
-          "link": "https://cses.fi/problemset/task/signal-20processing"
+          "link": "https://cses.fi/problemset/task/2113"
         },
         {
           "id": "new-roads-queries",
           "name": "New Roads Queries",
           "tags": [
-            "hld"
+            "HLD"
           ],
-          "link": "https://cses.fi/problemset/task/new-20roads-20queries"
+          "link": "https://cses.fi/problemset/task/2101"
         },
         {
           "id": "dynamic-connectivity",
           "name": "Dynamic Connectivity",
           "tags": [
-            "dynamic",
-            "dsu"
+            "Dynamic DSU"
           ],
-          "link": "https://cses.fi/problemset/task/dynamic-20connectivity"
+          "link": "https://cses.fi/problemset/task/2133"
         },
         {
           "id": "parcel-delivery",
           "name": "Parcel Delivery",
           "tags": [
-            "max",
-            "flow",
-            "min",
-            "cost",
-            "fixed",
-            "flow"
+            "Max Flow Min Cost",
+            "Fixed flow"
           ],
-          "link": "https://cses.fi/problemset/task/parcel-20delivery"
+          "link": "https://cses.fi/problemset/task/2121"
         },
         {
           "id": "task-assignment",
           "name": "Task Assignment",
           "tags": [
-            "max",
-            "flow",
-            "min",
-            "cost"
+            "Max Flow Min Cost"
           ],
-          "link": "https://cses.fi/problemset/task/task-20assignment"
+          "link": "https://cses.fi/problemset/task/2129"
         },
         {
           "id": "distinct-routes-ii",
           "name": "Distinct Routes II",
           "tags": [
-            "max",
-            "flow",
-            "min",
-            "cost",
-            "path",
-            "reconstruction"
+            "Max Flow Min Cost",
+            "Path reconstruction"
           ],
-          "link": "https://cses.fi/problemset/task/distinct-20routes-20ii"
+          "link": "https://cses.fi/problemset/task/2130"
         }
       ]
     },
@@ -1996,67 +1910,71 @@
           "id": "sliding-window-sum",
           "name": "Sliding Window Sum",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20sum"
+          "link": "https://cses.fi/problemset/task/3220"
         },
         {
           "id": "sliding-window-minimum",
           "name": "Sliding Window Minimum",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20minimum"
+          "link": "https://cses.fi/problemset/task/3221"
         },
         {
           "id": "sliding-window-xor",
           "name": "Sliding Window Xor",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20xor"
+          "link": "https://cses.fi/problemset/task/3426"
         },
         {
           "id": "sliding-window-or",
           "name": "Sliding Window Or",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20or"
+          "tags": [
+            "Two Stack"
+          ],
+          "link": "https://cses.fi/problemset/task/3405"
         },
         {
           "id": "sliding-window-distinct-values",
           "name": "Sliding Window Distinct Values",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20distinct-20values"
+          "link": "https://cses.fi/problemset/task/3222"
         },
         {
           "id": "sliding-window-mode",
           "name": "Sliding Window Mode",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20mode"
+          "link": "https://cses.fi/problemset/task/3224"
         },
         {
           "id": "sliding-window-mex",
           "name": "Sliding Window Mex",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20mex"
+          "link": "https://cses.fi/problemset/task/3219"
         },
         {
           "id": "sliding-window-median",
           "name": "Sliding Window Median",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20median"
+          "link": "https://cses.fi/problemset/task/1076"
         },
         {
           "id": "sliding-window-cost",
           "name": "Sliding Window Cost",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20cost"
+          "link": "https://cses.fi/problemset/task/1077"
         },
         {
           "id": "sliding-window-inversions",
           "name": "Sliding Window Inversions",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20inversions"
+          "tags": [
+            "Segment Tree"
+          ],
+          "link": "https://cses.fi/problemset/task/3223"
         },
         {
           "id": "sliding-window-advertisement",
           "name": "Sliding Window Advertisement",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sliding-20window-20advertisement"
+          "link": "https://cses.fi/problemset/task/3227"
         }
       ]
     },
@@ -2067,38 +1985,44 @@
         {
           "id": "hidden-integer",
           "name": "Hidden Integer",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/hidden-20integer"
+          "tags": [
+            "Binary Search"
+          ],
+          "link": "https://cses.fi/problemset/task/3112"
         },
         {
           "id": "hidden-permutation",
           "name": "Hidden Permutation",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/hidden-20permutation"
+          "tags": [
+            "Merge Sort"
+          ],
+          "link": "https://cses.fi/problemset/task/3139"
         },
         {
           "id": "k-th-highest-score",
           "name": "K-th Highest Score",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/k-th-20highest-20score"
+          "tags": [
+            "Binary Seach"
+          ],
+          "link": "https://cses.fi/problemset/task/3305"
         },
         {
           "id": "permuted-binary-strings",
           "name": "Permuted Binary Strings",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/permuted-20binary-20strings"
+          "link": "https://cses.fi/problemset/task/3228"
         },
         {
           "id": "colored-chairs",
           "name": "Colored Chairs",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/colored-20chairs"
+          "link": "https://cses.fi/problemset/task/3273"
         },
         {
           "id": "inversion-sorting",
           "name": "Inversion Sorting",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/inversion-20sorting"
+          "link": "https://cses.fi/problemset/task/3140"
         }
       ]
     },
@@ -2110,72 +2034,74 @@
           "id": "counting-bits",
           "name": "Counting Bits",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20bits"
+          "link": "https://cses.fi/problemset/task/1146"
         },
         {
           "id": "maximum-xor-subarray",
           "name": "Maximum Xor Subarray",
           "tags": [
-            "trie",
-            "divide",
-            "and",
-            "conquer"
+            "Trie",
+            "Divide and Conquer"
           ],
-          "link": "https://cses.fi/problemset/task/maximum-20xor-20subarray"
+          "link": "https://cses.fi/problemset/task/1655"
         },
         {
           "id": "maximum-xor-subset",
           "name": "Maximum Xor Subset",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/maximum-20xor-20subset"
+          "tags": [
+            "Xor Basis"
+          ],
+          "link": "https://cses.fi/problemset/task/3191"
         },
         {
           "id": "number-of-subset-xors",
           "name": "Number of Subset Xors",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/number-20of-20subset-20xors"
+          "tags": [
+            "Xor Basis"
+          ],
+          "link": "https://cses.fi/problemset/task/3211"
         },
         {
           "id": "k-subset-xors",
           "name": "K Subset Xors",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/k-20subset-20xors"
+          "link": "https://cses.fi/problemset/task/3192"
         },
         {
           "id": "all-subarray-xors",
           "name": "All Subarray Xors",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/all-20subarray-20xors"
+          "link": "https://cses.fi/problemset/task/3233"
         },
         {
           "id": "xor-pyramid-peak",
           "name": "Xor Pyramid Peak",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/xor-20pyramid-20peak"
+          "link": "https://cses.fi/problemset/task/2419"
         },
         {
           "id": "xor-pyramid-diagonal",
           "name": "Xor Pyramid Diagonal",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/xor-20pyramid-20diagonal"
+          "link": "https://cses.fi/problemset/task/3194"
         },
         {
           "id": "xor-pyramid-row",
           "name": "Xor Pyramid Row",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/xor-20pyramid-20row"
+          "link": "https://cses.fi/problemset/task/3195"
         },
         {
           "id": "sos-bit-problem",
           "name": "SOS Bit Problem",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sos-20bit-20problem"
+          "link": "https://cses.fi/problemset/task/1654"
         },
         {
           "id": "and-subset-count",
           "name": "And Subset Count",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/and-20subset-20count"
+          "link": "https://cses.fi/problemset/task/3141"
         }
       ]
     },
@@ -2187,51 +2113,56 @@
           "id": "inverse-inversions",
           "name": "Inverse Inversions",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/inverse-20inversions"
+          "link": "https://cses.fi/problemset/task/2214"
         },
         {
           "id": "monotone-subsequences",
           "name": "Monotone Subsequences",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/monotone-20subsequences"
+          "link": "https://cses.fi/problemset/task/2215"
         },
         {
           "id": "third-permutation",
           "name": "Third Permutation",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/third-20permutation"
+          "tags": [
+            "Construction"
+          ],
+          "link": "https://cses.fi/problemset/task/3422"
         },
         {
           "id": "permutation-prime-sums",
           "name": "Permutation Prime Sums",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/permutation-20prime-20sums"
+          "tags": [
+            "Math",
+            "Greedy"
+          ],
+          "link": "https://cses.fi/problemset/task/3423"
         },
         {
           "id": "chess-tournament",
           "name": "Chess Tournament",
           "tags": [
-            "greedy"
+            "Greedy"
           ],
-          "link": "https://cses.fi/problemset/task/chess-20tournament"
+          "link": "https://cses.fi/problemset/task/1697"
         },
         {
           "id": "distinct-sums-grid",
           "name": "Distinct Sums Grid",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20sums-20grid"
+          "link": "https://cses.fi/problemset/task/3424"
         },
         {
           "id": "filling-trominos",
           "name": "Filling Trominos",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/filling-20trominos"
+          "link": "https://cses.fi/problemset/task/2423"
         },
         {
           "id": "grid-path-construction",
           "name": "Grid Path Construction",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/grid-20path-20construction"
+          "link": "https://cses.fi/problemset/task/2418"
         }
       ]
     },
@@ -2242,200 +2173,202 @@
         {
           "id": "nearest-shops",
           "name": "Nearest Shops",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/nearest-20shops"
+          "tags": [
+            "BFS"
+          ],
+          "link": "https://cses.fi/problemset/task/3303"
         },
         {
           "id": "pr-fer-code",
           "name": "Prüfer Code",
           "tags": [
-            "pr-fer",
-            "code"
+            "Prüfer Code"
           ],
-          "link": "https://cses.fi/problemset/task/pr-fer-20code"
+          "link": "https://cses.fi/problemset/task/1134"
         },
         {
           "id": "tree-traversals",
           "name": "Tree Traversals",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/tree-20traversals"
+          "link": "https://cses.fi/problemset/task/1702"
         },
         {
           "id": "course-schedule-ii",
           "name": "Course Schedule II",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/course-20schedule-20ii"
+          "tags": [
+            "Topological Sort"
+          ],
+          "link": "https://cses.fi/problemset/task/1757"
         },
         {
           "id": "acyclic-graph-edges",
           "name": "Acyclic Graph Edges",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/acyclic-20graph-20edges"
+          "link": "https://cses.fi/problemset/task/1756"
         },
         {
           "id": "strongly-connected-edges",
           "name": "Strongly Connected Edges",
           "tags": [
-            "bridge"
+            "Bridge"
           ],
-          "link": "https://cses.fi/problemset/task/strongly-20connected-20edges"
+          "link": "https://cses.fi/problemset/task/2177"
         },
         {
           "id": "even-outdegree-edges",
           "name": "Even Outdegree Edges",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/even-20outdegree-20edges"
+          "link": "https://cses.fi/problemset/task/2179"
         },
         {
           "id": "graph-girth",
           "name": "Graph Girth",
           "tags": [
-            "bfs",
-            "tree"
+            "BFS Tree"
           ],
-          "link": "https://cses.fi/problemset/task/graph-20girth"
+          "link": "https://cses.fi/problemset/task/1707"
         },
         {
           "id": "fixed-length-walk-queries",
           "name": "Fixed Length Walk Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/fixed-20length-20walk-20queries"
+          "link": "https://cses.fi/problemset/task/3357"
         },
         {
           "id": "transfer-speeds-sum",
           "name": "Transfer Speeds Sum",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/transfer-20speeds-20sum"
+          "link": "https://cses.fi/problemset/task/3111"
         },
         {
           "id": "mst-edge-check",
           "name": "MST Edge Check",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/mst-20edge-20check"
+          "tags": [
+            "DSU"
+          ],
+          "link": "https://cses.fi/problemset/task/3407"
         },
         {
           "id": "mst-edge-set-check",
           "name": "MST Edge Set Check",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/mst-20edge-20set-20check"
+          "link": "https://cses.fi/problemset/task/3408"
         },
         {
           "id": "mst-edge-cost",
           "name": "MST Edge Cost",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/mst-20edge-20cost"
+          "tags": [
+            "HLD",
+            "DSU"
+          ],
+          "link": "https://cses.fi/problemset/task/3409"
         },
         {
           "id": "network-breakdown",
           "name": "Network Breakdown",
           "tags": [
-            "dsu",
-            "with",
-            "rollback"
+            "DSU with rollback"
           ],
-          "link": "https://cses.fi/problemset/task/network-20breakdown"
+          "link": "https://cses.fi/problemset/task/1677"
         },
         {
           "id": "tree-coin-collecting-i",
           "name": "Tree Coin Collecting I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/tree-20coin-20collecting-20i"
+          "link": "https://cses.fi/problemset/task/3114"
         },
         {
           "id": "tree-coin-collecting-ii",
           "name": "Tree Coin Collecting II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/tree-20coin-20collecting-20ii"
+          "link": "https://cses.fi/problemset/task/3149"
         },
         {
           "id": "tree-isomorphism-i",
           "name": "Tree Isomorphism I",
           "tags": [
-            "tree",
-            "isomorphism",
+            "Tree Isomorphism",
             "rooted"
           ],
-          "link": "https://cses.fi/problemset/task/tree-20isomorphism-20i"
+          "link": "https://cses.fi/problemset/task/1700"
         },
         {
           "id": "tree-isomorphism-ii",
           "name": "Tree Isomorphism II",
           "tags": [
-            "tree",
-            "isomorphism",
+            "Tree Isomorphism",
             "unrooted"
           ],
-          "link": "https://cses.fi/problemset/task/tree-20isomorphism-20ii"
+          "link": "https://cses.fi/problemset/task/1701"
         },
         {
           "id": "flight-route-requests",
           "name": "Flight Route Requests",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/flight-20route-20requests"
+          "link": "https://cses.fi/problemset/task/1699"
         },
         {
           "id": "critical-cities",
           "name": "Critical Cities",
           "tags": [
-            "dominator",
-            "tree"
+            "Dominator Tree"
           ],
-          "link": "https://cses.fi/problemset/task/critical-20cities"
+          "link": "https://cses.fi/problemset/task/1703"
         },
         {
           "id": "visiting-cities",
           "name": "Visiting Cities",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/visiting-20cities"
+          "tags": [
+            "Dijkstra",
+            "Articulation Point"
+          ],
+          "link": "https://cses.fi/problemset/task/1203"
         },
         {
           "id": "graph-coloring",
           "name": "Graph Coloring",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/graph-20coloring"
+          "link": "https://cses.fi/problemset/task/3308"
         },
         {
           "id": "bus-companies",
           "name": "Bus Companies",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/bus-20companies"
+          "link": "https://cses.fi/problemset/task/3158"
         },
         {
           "id": "split-into-two-paths",
           "name": "Split into Two Paths",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/split-20into-20two-20paths"
+          "link": "https://cses.fi/problemset/task/3358"
         },
         {
           "id": "network-renovation",
           "name": "Network Renovation",
           "tags": [
-            "euler",
-            "tour"
+            "Euler Tour"
           ],
-          "link": "https://cses.fi/problemset/task/network-20renovation"
+          "link": "https://cses.fi/problemset/task/1704"
         },
         {
           "id": "forbidden-cities",
           "name": "Forbidden Cities",
           "tags": [
-            "block",
-            "cut",
-            "tree"
+            "Block Cut Tree"
           ],
-          "link": "https://cses.fi/problemset/task/forbidden-20cities"
+          "link": "https://cses.fi/problemset/task/1705"
         },
         {
           "id": "creating-offices",
           "name": "Creating Offices",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/creating-20offices"
+          "link": "https://cses.fi/problemset/task/1752"
         },
         {
           "id": "new-flight-routes",
           "name": "New Flight Routes",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/new-20flight-20routes"
+          "link": "https://cses.fi/problemset/task/1685"
         }
       ]
     },
@@ -2446,114 +2379,117 @@
         {
           "id": "filled-subgrid-count-i",
           "name": "Filled Subgrid Count I",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/filled-20subgrid-20count-20i"
+          "tags": [
+            "DP"
+          ],
+          "link": "https://cses.fi/problemset/task/3413"
         },
         {
           "id": "filled-subgrid-count-ii",
           "name": "Filled Subgrid Count II",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/filled-20subgrid-20count-20ii"
+          "tags": [
+            "DP",
+            "Monotone stack"
+          ],
+          "link": "https://cses.fi/problemset/task/3414"
         },
         {
           "id": "all-letter-subgrid-count-i",
           "name": "All Letter Subgrid Count I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/all-20letter-20subgrid-20count-20i"
+          "link": "https://cses.fi/problemset/task/3415"
         },
         {
           "id": "all-letter-subgrid-count-ii",
           "name": "All Letter Subgrid Count II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/all-20letter-20subgrid-20count-20ii"
+          "link": "https://cses.fi/problemset/task/3416"
         },
         {
           "id": "border-subgrid-count-i",
           "name": "Border Subgrid Count I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/border-20subgrid-20count-20i"
+          "link": "https://cses.fi/problemset/task/3417"
         },
         {
           "id": "border-subgrid-count-ii",
           "name": "Border Subgrid Count II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/border-20subgrid-20count-20ii"
+          "link": "https://cses.fi/problemset/task/3418"
         },
         {
           "id": "raab-game-ii",
           "name": "Raab Game II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/raab-20game-20ii"
+          "link": "https://cses.fi/problemset/task/3400"
         },
         {
           "id": "empty-string",
           "name": "Empty String",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/empty-20string"
+          "link": "https://cses.fi/problemset/task/1080"
         },
         {
           "id": "permutation-inversions",
           "name": "Permutation Inversions",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/permutation-20inversions"
+          "link": "https://cses.fi/problemset/task/2229"
         },
         {
           "id": "counting-bishops",
           "name": "Counting Bishops",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20bishops"
+          "link": "https://cses.fi/problemset/task/2176"
         },
         {
           "id": "counting-sequences",
           "name": "Counting Sequences",
           "tags": [
-            "inclusion",
-            "exclusion",
-            "principle"
+            "Inclusion Exclusion Principle"
           ],
-          "link": "https://cses.fi/problemset/task/counting-20sequences"
+          "link": "https://cses.fi/problemset/task/2228"
         },
         {
           "id": "grid-paths-ii",
           "name": "Grid Paths II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/grid-20paths-20ii"
+          "link": "https://cses.fi/problemset/task/1078"
         },
         {
           "id": "counting-permutations",
           "name": "Counting Permutations",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20permutations"
+          "link": "https://cses.fi/problemset/task/1075"
         },
         {
           "id": "grid-completion",
           "name": "Grid Completion",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/grid-20completion"
+          "link": "https://cses.fi/problemset/task/2429"
         },
         {
           "id": "counting-reorders",
           "name": "Counting Reorders",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20reorders"
+          "link": "https://cses.fi/problemset/task/2421"
         },
         {
           "id": "tournament-graph-distribution",
           "name": "Tournament Graph Distribution",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/tournament-20graph-20distribution"
+          "link": "https://cses.fi/problemset/task/3232"
         },
         {
           "id": "collecting-numbers-distribution",
           "name": "Collecting Numbers Distribution",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/collecting-20numbers-20distribution"
+          "link": "https://cses.fi/problemset/task/3157"
         },
         {
           "id": "functional-graph-distribution",
           "name": "Functional Graph Distribution",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/functional-20graph-20distribution"
+          "link": "https://cses.fi/problemset/task/2415"
         }
       ]
     },
@@ -2565,199 +2501,201 @@
           "id": "shortest-subsequence",
           "name": "Shortest Subsequence",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/shortest-20subsequence"
+          "link": "https://cses.fi/problemset/task/1087"
         },
         {
           "id": "distinct-values-sum",
           "name": "Distinct Values Sum",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20values-20sum"
+          "tags": [
+            "Contribution Technique"
+          ],
+          "link": "https://cses.fi/problemset/task/3150"
         },
         {
           "id": "distinct-values-splits",
           "name": "Distinct Values Splits",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/distinct-20values-20splits"
+          "tags": [
+            "DP",
+            "Prefix Sum"
+          ],
+          "link": "https://cses.fi/problemset/task/3190"
         },
         {
           "id": "swap-game",
           "name": "Swap Game",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/swap-20game"
+          "link": "https://cses.fi/problemset/task/1670"
         },
         {
           "id": "beautiful-permutation-ii",
           "name": "Beautiful Permutation II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/beautiful-20permutation-20ii"
+          "link": "https://cses.fi/problemset/task/3175"
         },
         {
           "id": "multiplication-table",
           "name": "Multiplication Table",
           "tags": [
-            "binary",
-            "search",
-            "harmonic",
-            "progression"
+            "Binary Search",
+            "Harmonic Progression"
           ],
-          "link": "https://cses.fi/problemset/task/multiplication-20table"
+          "link": "https://cses.fi/problemset/task/2422"
         },
         {
           "id": "bubble-sort-rounds-i",
           "name": "Bubble Sort Rounds I",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/bubble-20sort-20rounds-20i"
+          "tags": [
+            "Sorting"
+          ],
+          "link": "https://cses.fi/problemset/task/3151"
         },
         {
           "id": "bubble-sort-rounds-ii",
           "name": "Bubble Sort Rounds II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/bubble-20sort-20rounds-20ii"
+          "link": "https://cses.fi/problemset/task/3152"
         },
         {
           "id": "nearest-campsites-i",
           "name": "Nearest Campsites I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/nearest-20campsites-20i"
+          "link": "https://cses.fi/problemset/task/3306"
         },
         {
           "id": "nearest-campsites-ii",
           "name": "Nearest Campsites II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/nearest-20campsites-20ii"
+          "link": "https://cses.fi/problemset/task/3307"
         },
         {
           "id": "advertisement",
           "name": "Advertisement",
           "tags": [
-            "segment",
-            "tree"
+            "Segment Tree"
           ],
-          "link": "https://cses.fi/problemset/task/advertisement"
+          "link": "https://cses.fi/problemset/task/1142"
         },
         {
           "id": "special-substrings",
           "name": "Special Substrings",
           "tags": [
-            "constructive",
-            "hashing"
+            "Constructive",
+            "Hashing"
           ],
-          "link": "https://cses.fi/problemset/task/special-20substrings"
+          "link": "https://cses.fi/problemset/task/2186"
         },
         {
           "id": "counting-lcm-arrays",
           "name": "Counting LCM Arrays",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/counting-20lcm-20arrays"
+          "link": "https://cses.fi/problemset/task/3169"
         },
         {
           "id": "square-subsets",
           "name": "Square Subsets",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/square-20subsets"
+          "link": "https://cses.fi/problemset/task/3193"
         },
         {
           "id": "subarray-sum-constraints",
           "name": "Subarray Sum Constraints",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/subarray-20sum-20constraints"
+          "link": "https://cses.fi/problemset/task/3294"
         },
         {
           "id": "water-containers-moves",
           "name": "Water Containers Moves",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/water-20containers-20moves"
+          "link": "https://cses.fi/problemset/task/3213"
         },
         {
           "id": "water-containers-queries",
           "name": "Water Containers Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/water-20containers-20queries"
+          "link": "https://cses.fi/problemset/task/3214"
         },
         {
           "id": "stack-weights",
           "name": "Stack Weights",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/stack-20weights"
+          "link": "https://cses.fi/problemset/task/2425"
         },
         {
           "id": "maximum-average-subarrays",
           "name": "Maximum Average Subarrays",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/maximum-20average-20subarrays"
+          "link": "https://cses.fi/problemset/task/3301"
         },
         {
           "id": "subsets-with-fixed-average",
           "name": "Subsets with Fixed Average",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/subsets-20with-20fixed-20average"
+          "link": "https://cses.fi/problemset/task/3302"
         },
         {
           "id": "two-array-average",
           "name": "Two Array Average",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/two-20array-20average"
+          "link": "https://cses.fi/problemset/task/3361"
         },
         {
           "id": "pyramid-array",
           "name": "Pyramid Array",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/pyramid-20array"
+          "link": "https://cses.fi/problemset/task/1747"
         },
         {
           "id": "permutation-subsequence",
           "name": "Permutation Subsequence",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/permutation-20subsequence"
+          "link": "https://cses.fi/problemset/task/3404"
         },
         {
           "id": "bit-inversions",
           "name": "Bit Inversions",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/bit-20inversions"
+          "link": "https://cses.fi/problemset/task/1188"
         },
         {
           "id": "writing-numbers",
           "name": "Writing Numbers",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/writing-20numbers"
+          "link": "https://cses.fi/problemset/task/1086"
         },
         {
           "id": "letter-pair-move-game",
           "name": "Letter Pair Move Game",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/letter-20pair-20move-20game"
+          "link": "https://cses.fi/problemset/task/2427"
         },
         {
           "id": "maximum-building-i",
           "name": "Maximum Building I",
           "tags": [
-            "segment",
-            "tree"
+            "Segment Tree"
           ],
-          "link": "https://cses.fi/problemset/task/maximum-20building-20i"
+          "link": "https://cses.fi/problemset/task/1147"
         },
         {
           "id": "sorting-methods",
           "name": "Sorting Methods",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/sorting-20methods"
+          "link": "https://cses.fi/problemset/task/1162"
         },
         {
           "id": "cyclic-array",
           "name": "Cyclic Array",
           "tags": [
-            "binary",
-            "search",
-            "greedy"
+            "Binary Search",
+            "Greedy"
           ],
-          "link": "https://cses.fi/problemset/task/cyclic-20array"
+          "link": "https://cses.fi/problemset/task/1191"
         },
         {
           "id": "list-of-sums",
           "name": "List of Sums",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/list-20of-20sums"
+          "link": "https://cses.fi/problemset/task/2414"
         }
       ]
     },
@@ -2768,211 +2706,200 @@
         {
           "id": "bouncing-ball-steps",
           "name": "Bouncing Ball Steps",
-          "tags": [],
-          "link": "https://cses.fi/problemset/task/bouncing-20ball-20steps"
+          "tags": [
+            "Math"
+          ],
+          "link": "https://cses.fi/problemset/task/3215"
         },
         {
           "id": "bouncing-ball-cycle",
           "name": "Bouncing Ball Cycle",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/bouncing-20ball-20cycle"
+          "link": "https://cses.fi/problemset/task/3216"
         },
         {
           "id": "knight-moves-queries",
           "name": "Knight Moves Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/knight-20moves-20queries"
+          "link": "https://cses.fi/problemset/task/3218"
         },
         {
           "id": "k-subset-sums-i",
           "name": "K Subset Sums I",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/k-20subset-20sums-20i"
+          "link": "https://cses.fi/problemset/task/3108"
         },
         {
           "id": "k-subset-sums-ii",
           "name": "K Subset Sums II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/k-20subset-20sums-20ii"
+          "link": "https://cses.fi/problemset/task/3109"
         },
         {
           "id": "increasing-array-ii",
           "name": "Increasing Array II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/increasing-20array-20ii"
+          "link": "https://cses.fi/problemset/task/2132"
         },
         {
           "id": "food-division",
           "name": "Food Division",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/food-20division"
+          "link": "https://cses.fi/problemset/task/1189"
         },
         {
           "id": "swap-round-sorting",
           "name": "Swap Round Sorting",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/swap-20round-20sorting"
+          "link": "https://cses.fi/problemset/task/1698"
         },
         {
           "id": "binary-subsequences",
           "name": "Binary Subsequences",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/binary-20subsequences"
+          "link": "https://cses.fi/problemset/task/2430"
         },
         {
           "id": "school-excursion",
           "name": "School Excursion",
           "tags": [
-            "knapsack",
-            "dp",
-            "bitset"
+            "Knapsack DP",
+            "Bitset"
           ],
-          "link": "https://cses.fi/problemset/task/school-20excursion"
+          "link": "https://cses.fi/problemset/task/1706"
         },
         {
           "id": "coin-grid",
           "name": "Coin Grid",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/coin-20grid"
+          "link": "https://cses.fi/problemset/task/1709"
         },
         {
           "id": "grid-coloring-ii",
           "name": "Grid Coloring II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/grid-20coloring-20ii"
+          "link": "https://cses.fi/problemset/task/3312"
         },
         {
           "id": "programmers-and-artists",
           "name": "Programmers and Artists",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/programmers-20and-20artists"
+          "link": "https://cses.fi/problemset/task/2426"
         },
         {
           "id": "removing-digits-ii",
           "name": "Removing Digits II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/removing-20digits-20ii"
+          "link": "https://cses.fi/problemset/task/2174"
         },
         {
           "id": "coin-arrangement",
           "name": "Coin Arrangement",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/coin-20arrangement"
+          "link": "https://cses.fi/problemset/task/2180"
         },
         {
           "id": "replace-with-difference",
           "name": "Replace with Difference",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/replace-20with-20difference"
+          "link": "https://cses.fi/problemset/task/3159"
         },
         {
           "id": "grid-puzzle-i",
           "name": "Grid Puzzle I",
           "tags": [
-            "max",
-            "flow",
-            "min",
-            "cut"
+            "Max Flow Min Cut"
           ],
-          "link": "https://cses.fi/problemset/task/grid-20puzzle-20i"
+          "link": "https://cses.fi/problemset/task/2432"
         },
         {
           "id": "grid-puzzle-ii",
           "name": "Grid Puzzle II",
           "tags": [
-            "max",
-            "flow",
-            "max",
-            "cost"
+            "Max Flow Max Cost"
           ],
-          "link": "https://cses.fi/problemset/task/grid-20puzzle-20ii"
+          "link": "https://cses.fi/problemset/task/2131"
         },
         {
           "id": "bit-substrings",
           "name": "Bit Substrings",
           "tags": [
-            "fft"
+            "FFT"
           ],
-          "link": "https://cses.fi/problemset/task/bit-20substrings"
+          "link": "https://cses.fi/problemset/task/2115"
         },
         {
           "id": "reversal-sorting",
           "name": "Reversal Sorting",
           "tags": [
-            "implicit",
-            "treap"
+            "Implicit Treap"
           ],
-          "link": "https://cses.fi/problemset/task/reversal-20sorting"
+          "link": "https://cses.fi/problemset/task/2075"
         },
         {
           "id": "book-shop-ii",
           "name": "Book Shop II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/book-20shop-20ii"
+          "link": "https://cses.fi/problemset/task/1159"
         },
         {
           "id": "gcd-subsets",
           "name": "GCD Subsets",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/gcd-20subsets"
+          "link": "https://cses.fi/problemset/task/3161"
         },
         {
           "id": "minimum-cost-pairs",
           "name": "Minimum Cost Pairs",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/minimum-20cost-20pairs"
+          "link": "https://cses.fi/problemset/task/3402"
         },
         {
           "id": "same-sum-subsets",
           "name": "Same Sum Subsets",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/same-20sum-20subsets"
+          "link": "https://cses.fi/problemset/task/3425"
         },
         {
           "id": "mex-grid-queries",
           "name": "Mex Grid Queries",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/mex-20grid-20queries"
+          "link": "https://cses.fi/problemset/task/1157"
         },
         {
           "id": "maximum-building-ii",
           "name": "Maximum Building II",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/maximum-20building-20ii"
+          "link": "https://cses.fi/problemset/task/1148"
         },
         {
           "id": "stick-divisions",
           "name": "Stick Divisions",
           "tags": [
-            "huffman",
-            "coding",
+            "Huffman Coding",
             "greedy"
           ],
-          "link": "https://cses.fi/problemset/task/stick-20divisions"
+          "link": "https://cses.fi/problemset/task/1161"
         },
         {
           "id": "stick-difference",
           "name": "Stick Difference",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/stick-20difference"
+          "link": "https://cses.fi/problemset/task/3401"
         },
         {
           "id": "coding-company",
           "name": "Coding Company",
           "tags": [
-            "open",
-            "and",
-            "close",
-            "interval",
-            "dp"
+            "Open and Close Interval DP"
           ],
-          "link": "https://cses.fi/problemset/task/coding-20company"
+          "link": "https://cses.fi/problemset/task/1665"
         },
         {
           "id": "two-stacks-sorting",
           "name": "Two Stacks Sorting",
           "tags": [],
-          "link": "https://cses.fi/problemset/task/two-20stacks-20sorting"
+          "link": "https://cses.fi/problemset/task/2402"
         }
       ]
     }

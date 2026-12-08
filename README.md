@@ -24,7 +24,7 @@ Milestones:
 | Status | Name | Tags | Link |
 | ---- | ---- | ---- | ---- |
 | ✔ | Weird Algorithm |  | [Code](Introductory%20Problems/Weird%20Algorithm.cpp) |
-| ✔ | Missing Number |  | [Code](Introductory%20Problems/Missing%20Number.cpp) |
+| ✔ | Missing Number | `Mathematics` / `Sorting` | [Code](Introductory%20Problems/Missing%20Number.cpp) |
 | ✔ | Repetitions |  | [Code](Introductory%20Problems/Repetitions.cpp) |
 | ✔ | Increasing Array |  | [Code](Introductory%20Problems/Increasing%20Array.cpp) |
 | ✔ | Permutations |  | [Code](Introductory%20Problems/Permutations.cpp) |
