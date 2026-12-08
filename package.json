@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "main": "generator.js",
   "scripts": {
+    "sync-tags": "node ./generator/sync-tags.js",
     "build": "node ./generator/generator.js --basePath generator --outputPath ./build --topicsPath ./data",
     "dev": "node ./generator/generator.js --basePath generator --outputPath ./dev --topicsPath ./data",
     "clean": "rm -rf dist dev",
