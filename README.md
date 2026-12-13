@@ -226,8 +226,8 @@ Milestones:
 | ✔ | Creating Strings II |  | [Code](Mathematics/Creating%20Strings%20II.cpp) |
 | ✔ | Distributing Apples |  | [Code](Mathematics/Distributing%20Apples.cpp) |
 | ✔ | Christmas Party |  | [Code](Mathematics/Christmas%20Party.cpp) |
-|  | Permutation Order |  | [Code](Mathematics/Permutation%20Order.cpp) |
-|  | Permutation Rounds |  | [Code](Mathematics/Permutation%20Rounds.cpp) |
+| ✔ | Permutation Order | `Math` | [Code](Mathematics/Permutation%20Order.cpp) |
+| ✔ | Permutation Rounds | `DSU` `LCM mod` | [Code](Mathematics/Permutation%20Rounds.cpp) |
 | ✔ | Bracket Sequences I |  | [Code](Mathematics/Bracket%20Sequences%20I.cpp) |
 | ✔ | Bracket Sequences II |  | [Code](Mathematics/Bracket%20Sequences%20II.cpp) |
 | ✔ | Counting Necklaces |  | [Code](Mathematics/Counting%20Necklaces.cpp) |
@@ -260,7 +260,7 @@ Milestones:
 | ✔ | Finding Periods | `Z function` `Prefix function` / `Hashing` | [Code](String%20Algorithms/Finding%20Periods.cpp) |
 | ✔ | Minimal Rotation | `Suffix Automata` | [Code](String%20Algorithms/Minimal%20Rotation.cpp) |
 | ✔ | Longest Palindrome | `Manacher` | [Code](String%20Algorithms/Longest%20Palindrome.cpp) |
-|  | All Palindromes |  | [Code](String%20Algorithms/All%20Palindromes.cpp) |
+| ✔ | All Palindromes | `Manacher` | [Code](String%20Algorithms/All%20Palindromes.cpp) |
 |  | Required Substring |  | [Code](String%20Algorithms/Required%20Substring.cpp) |
 | ✔ | Palindrome Queries | `Range Sum` `Hashing` | [Code](String%20Algorithms/Palindrome%20Queries.cpp) |
 | ✔ | Finding Patterns |  | [Code](String%20Algorithms/Finding%20Patterns.cpp) |
@@ -457,22 +457,22 @@ Milestones:
 | ✔ | Special Substrings | `Constructive` `Hashing` | [Code](Additional%20Problems%20I/Special%20Substrings.cpp) |
 |  | Counting LCM Arrays |  | [Code](Additional%20Problems%20I/Counting%20LCM%20Arrays.cpp) |
 |  | Square Subsets |  | [Code](Additional%20Problems%20I/Square%20Subsets.cpp) |
-|  | Subarray Sum Constraints |  | [Code](Additional%20Problems%20I/Subarray%20Sum%20Constraints.cpp) |
-|  | Water Containers Moves |  | [Code](Additional%20Problems%20I/Water%20Containers%20Moves.cpp) |
-|  | Water Containers Queries |  | [Code](Additional%20Problems%20I/Water%20Containers%20Queries.cpp) |
+| ✔ | Subarray Sum Constraints | `BFS` | [Code](Additional%20Problems%20I/Subarray%20Sum%20Constraints.cpp) |
+| ✔ | Water Containers Moves | `Dijkstra` | [Code](Additional%20Problems%20I/Water%20Containers%20Moves.cpp) |
+| ✔ | Water Containers Queries | `Math` | [Code](Additional%20Problems%20I/Water%20Containers%20Queries.cpp) |
 |  | Stack Weights |  | [Code](Additional%20Problems%20I/Stack%20Weights.cpp) |
 |  | Maximum Average Subarrays |  | [Code](Additional%20Problems%20I/Maximum%20Average%20Subarrays.cpp) |
 |  | Subsets with Fixed Average |  | [Code](Additional%20Problems%20I/Subsets%20with%20Fixed%20Average.cpp) |
 |  | Two Array Average |  | [Code](Additional%20Problems%20I/Two%20Array%20Average.cpp) |
-|  | Pyramid Array |  | [Code](Additional%20Problems%20I/Pyramid%20Array.cpp) |
+| ✔ | Pyramid Array | `Inversion Count` | [Code](Additional%20Problems%20I/Pyramid%20Array.cpp) |
 |  | Permutation Subsequence |  | [Code](Additional%20Problems%20I/Permutation%20Subsequence.cpp) |
 | ✔ | Bit Inversions |  | [Code](Additional%20Problems%20I/Bit%20Inversions.cpp) |
 | ✔ | Writing Numbers |  | [Code](Additional%20Problems%20I/Writing%20Numbers.cpp) |
 |  | Letter Pair Move Game |  | [Code](Additional%20Problems%20I/Letter%20Pair%20Move%20Game.cpp) |
 | ✔ | Maximum Building I | `Segment Tree` | [Code](Additional%20Problems%20I/Maximum%20Building%20I.cpp) |
-|  | Sorting Methods |  | [Code](Additional%20Problems%20I/Sorting%20Methods.cpp) |
+| ✔ | Sorting Methods | `Inversion Count` `DSU` `LIS` | [Code](Additional%20Problems%20I/Sorting%20Methods.cpp) |
 | ✔ | Cyclic Array | `Binary Search` `Greedy` | [Code](Additional%20Problems%20I/Cyclic%20Array.cpp) |
-|  | List of Sums |  | [Code](Additional%20Problems%20I/List%20of%20Sums.cpp) |
+| ✔ | List of Sums | `Brute Force` | [Code](Additional%20Problems%20I/List%20of%20Sums.cpp) |
 
 ## Additional Problems II
 
