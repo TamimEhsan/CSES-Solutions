@@ -1,0 +1,3 @@
+For each robot find the probability that it will stay in a cell after `k` moves. At first start by placing the robot in a cell with initial probabilty 1. Then for each step if the current cell has prob `p` and we can have `x` valid moves, so we add up the next cells prob by `p/x`.
+
+Then `(1-prob)` is the probability that it will not be in that cell after `k` moves. For each cell we multiply (cause each robots move independently) the empty probability and finally sum them all up.

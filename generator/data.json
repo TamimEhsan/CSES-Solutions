@@ -1289,13 +1289,18 @@
         {
           "id": "permutation-order",
           "name": "Permutation Order",
-          "tags": [],
+          "tags": [
+            "Math"
+          ],
           "link": "https://cses.fi/problemset/task/3397"
         },
         {
           "id": "permutation-rounds",
           "name": "Permutation Rounds",
-          "tags": [],
+          "tags": [
+            "DSU",
+            "LCM mod"
+          ],
           "link": "https://cses.fi/problemset/task/3398"
         },
         {
@@ -1373,7 +1378,9 @@
         {
           "id": "moving-robots",
           "name": "Moving Robots",
-          "tags": [],
+          "tags": [
+            "Expected Value"
+          ],
           "link": "https://cses.fi/problemset/task/1726"
         },
         {
@@ -1492,7 +1499,9 @@
         {
           "id": "all-palindromes",
           "name": "All Palindromes",
-          "tags": [],
+          "tags": [
+            "Manacher"
+          ],
           "link": "https://cses.fi/problemset/task/3138"
         },
         {
@@ -2237,7 +2246,9 @@
         {
           "id": "transfer-speeds-sum",
           "name": "Transfer Speeds Sum",
-          "tags": [],
+          "tags": [
+            "Kruskal"
+          ],
           "link": "https://cses.fi/problemset/task/3111"
         },
         {
@@ -2529,7 +2540,9 @@
         {
           "id": "beautiful-permutation-ii",
           "name": "Beautiful Permutation II",
-          "tags": [],
+          "tags": [
+            "Brute Force"
+          ],
           "link": "https://cses.fi/problemset/task/3175"
         },
         {
@@ -2599,19 +2612,25 @@
         {
           "id": "subarray-sum-constraints",
           "name": "Subarray Sum Constraints",
-          "tags": [],
+          "tags": [
+            "BFS"
+          ],
           "link": "https://cses.fi/problemset/task/3294"
         },
         {
           "id": "water-containers-moves",
           "name": "Water Containers Moves",
-          "tags": [],
+          "tags": [
+            "Dijkstra"
+          ],
           "link": "https://cses.fi/problemset/task/3213"
         },
         {
           "id": "water-containers-queries",
           "name": "Water Containers Queries",
-          "tags": [],
+          "tags": [
+            "Math"
+          ],
           "link": "https://cses.fi/problemset/task/3214"
         },
         {
@@ -2641,7 +2660,9 @@
         {
           "id": "pyramid-array",
           "name": "Pyramid Array",
-          "tags": [],
+          "tags": [
+            "Inversion Count"
+          ],
           "link": "https://cses.fi/problemset/task/1747"
         },
         {
@@ -2679,7 +2700,11 @@
         {
           "id": "sorting-methods",
           "name": "Sorting Methods",
-          "tags": [],
+          "tags": [
+            "Inversion Count",
+            "DSU",
+            "LIS"
+          ],
           "link": "https://cses.fi/problemset/task/1162"
         },
         {
@@ -2694,7 +2719,9 @@
         {
           "id": "list-of-sums",
           "name": "List of Sums",
-          "tags": [],
+          "tags": [
+            "Brute Force"
+          ],
           "link": "https://cses.fi/problemset/task/2414"
         }
       ]
@@ -2845,7 +2872,9 @@
         {
           "id": "gcd-subsets",
           "name": "GCD Subsets",
-          "tags": [],
+          "tags": [
+            "Number Theory"
+          ],
           "link": "https://cses.fi/problemset/task/3161"
         },
         {
